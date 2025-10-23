@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <?!= include('Stylesheet'); ?>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="/css/normalize.css">
+    <link rel="stylesheet" href="../estilos.css">
+    <link rel="stylesheet" href="../media-queries.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat|Open+Sans&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.0/css/all.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.0/css/v4-shims.css">
+    <link rel="icon" href="../img/LogoSinLetras.png" sizes="16x16">
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+ 
+
+    <title>Simulador - aCERcándonos a la RED</title>
+
+       
+    
+    <style>
+      /* Estilos básicos para el diseño */
+    
+
+      .contenido {
+          display: flex;
+          flex-direction: column;
+          width: 100%;
+          max-width: 700px;
+          margin: 10px auto;
+      }
+
+   
+
+      input, select, button {
+          width: 100%;
+          padding: 10px;
+          margin: 10px 0;
+          box-sizing: border-box;
+      }
+
+      table {
+          width: 100%;
+          border-collapse: collapse;
+          margin-top: 20px;
+      }
+
+      table, th, td {
+          border: 1px solid #ccc;
+          padding: 10px;
+          text-align: right;
+      }
+
+      th {
+          background-color: #f9f9f9;
+      }
+    
+      button {
+          /* background-color: #28a745; */
+          background-color: #004481;
+          color: white;
+          cursor: pointer;
+      }
+
+      button:hover {
+          background-color: #043263;;
+      }
+
+      .oculto {
+          display: none;
+      }
+
+      .resumen {
+          font-size: 1.2em;
+          font-weight: bold;
+          margin: 20px 0;
+      }
+
+  </style>
+
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YY7CRNE8XV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-YY7CRNE8XV');
+</script>
+    <script src="/js/main.js"></script>
+</head>
+<body>
+<!-- Comienza Menu -->
+<section class="container">
+  <div class="menup">                        
+    <nav>                                         
+      <ul>    
+        <li>
+          <a href="../home.html" onclick="close_tab_window();">
+              <img class="logo" src="https://www.acercandonos.com.mx/acercandonos/Logo2.png" height=65px alt="">
+          </a>                                       
+        </li>                              
+        
+        <!-- <li data-view="1" class="item"><i class="fas fa-users"></i> Quiénes Somos</li>       -->
+        <li data-view="1" class="item"><i class="fa fa-users"></i>Quiénes Somos</li>
+        <!-- <li data-view="2" class="item"><i class="fa fa-trophy"></i>Medalleros</li> -->
+        <li data-view="2" class="item"><i class="fa fa-sitemap"></i>Organigrama</li>
+        <!-- <li data-view="3" class="item"><i class="fa fa-balance-scale"></i>Normativas y Formatos</li> -->
+        <li data-view="3" class="item"><i class="fa fa-user-friends"></i>Nuestras Actividades</li>
+        <!-- <li data-view="4" class="item"><i class="fa fa-picture-o"></i>Recursos Gráficos</li>                                     -->
+        <!-- <li data-view="5" class="item"><i class="fa fa-headphones"></i>Te escuchamos</li> -->
+        <!-- <li data-view="6" class="item"><i class="fa fa-wrench"></i>Preguntas Frecuentes</li> -->
+        <li data-view="6" class="item"><i class="fa fa-comments-o"></i>Queremos Escucharte</li>                                        
+        <!-- <a href="http://130.211.175.240/wp-content/uploads/2017/07/Empleados-BBVA-subtitulos-V2.mp4?_=1" target="_blank" class="sinpuntos"> -->
+        <a href="../img/nuestrosvalores.png" target="_blank"  onclick="close_tab_window();">
+          <img class="sinpuntos" loading="lazy" src="https://www.acercandonos.com.mx/acercandonos/nuestrosvalores1.gif" alt="">
+        </a>           
+        </a><!-- <img class="nuestrosvalores" src="https://www.acercandonos.com.mx/acercandonos/nuestrosvalores1.gif"  height=60px alt=""> -->                                                
+        <!-- <li class="sinpuntos"> <img class="nuestrosvalores" src="img\nv.png" height=65px alt=""></li> -->                                       
+        <input type="checkbox" id="menuH" style="display: none;" />
+        <a href="#" for="menuH" class="hamburger">            
+            <label for="menuH"class="_layer -top"></label>
+            <label for="menuH" class="_layer -mid"></label>
+            <label for="menuH" class="_layer -bottom"></label>            
+        </a>
+                              
+        <nav class="menuppal">
+          <ul>
+            <li><a href="topcer/topcer.html" onclick="close_tab_window();">TOP CER</a></li>                                                                                
+            <li><a href="infoteca.html">Infoteca del Conocimiento</a></li>                                        
+            <li><a href="videoteca2.html">Videoteca del Conocimiento</a></li>                                        
+            <li><a href="boletin.html" onclick="close_tab_window();">Somos CER</a></li>
+            <li><a href="home_normativas.html" onclick="close_tab_window();">Normativas y Formatos</a></li>
+            <li><a href="inducciones.html" onclick="close_tab_window();">Inducciones</a></li>                                                                                
+            <li><a href="calendario.html">Calendario de Procesos Hipotecarios</a></li>   
+            <li><a href="simulador.html" onclick="close_tab_window();">Simulador</a></li>
+            <li><a href="https://forms.gle/VmiRzCTVrBbsyJTr7"  target="_blank"  onclick="close_tab_window();">Exprésate</a></li>            
+            <li><a href="comunicados-ceraldia.html"  onclick="close_tab_window();">CER al Día</a></li> 
+            <li><a href="medios-de-pago.html"  onclick="close_tab_window();">Medios de Pago</a></li>           
+            <!-- <li><a href="infografiaOnBoarding.html" onclick="close_tab_window();">Inducción al Site</a></li> -->
+            <!-- <li>Inducción al Site</li> -->
+              <li><a href="soporte-documental.html">Soporte Documental</a></li>
+<li><a href="https://acercandonos.web.app/pages/ruta_optima.html" target="_blank">Ruta Óptima</a></li>           
+              <li><a href="piezas.html" target="_blank">Piezas de Comunicación</a></li>           
+              <li><a href="piezas-cer-sopop.html" target="_blank">Comunicación a Clientes</a></li>                      
+          </ul> 
+        </nav>
+      </ul>           
+
+    </nav>
+  </div>
+
+  <div class="description" id="1"><div class="close">Cerrar Menú</div> 
+    <nav class="QuienesSomos">                                                                                                  
+      <section class="qs">
+        <section class="quienes">
+          <h2><i class="fas fa-users"></i>  Quiénes Somos</h2><br>
+          <h3a>Somos la Dirección orientada a brindar soporte y apoyo, de forma general, a la Dirección de Cobranza Minorista y en específico, a la Red de Cobranza Minorista (CER), llevando a cabo los procesos y operación que contribuyen a la Recuperación de manera centralizada.</h3a>
+        </section>
+        <section class="mision">
+          <h2><i class="fas fa-user-tie"></i>  Misión</h2>
+          <h4a>Coordinar y asegurar que los procesos de la Gestión de Cobranza, en todos los participantes, funcionen y estén totalmente apegados a Normativas, Políticas, Productos y Estrategias relacionados con la Administración y Recuperación del Portafolio de Particulares; garantizando la mejora continua y la gestión del Riesgo Operacional, apoyando el logro de los objetivos y metas de la Dirección de Cobranza Minorista.</h4a>      
+        </section>
+        <section class="vision">
+          <h2><i class="fas fa-hiking"></i>  Visión</h2>
+          <h4a>Ser el apoyo de toda la Dirección de Cobranza Minorista contribuyendo al logro de las metas y objetivos en apego a las políticas de la empresa.</h4a>      
+        </section>
+      </section>
+    </nav>
+  </div>
+        
+  <div class="description" id="2"><div class="close">Cerrar Menú</div>
+    <img class="organigrama" loading="lazy" src="https://www.acercandonos.com.mx/acercandonos/Organigrama-12052025.jpg" alt="">          
+  </div>
+                        
+  <div class="description" id="3"><div class="close">Cerrar Menú</div>
+      <div class="containeractividades">                                        
+        
+        
+        </a>
+        <a href="https://www.acercandonos.com.mx/acercandonos/Armando(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Armando(0124).jpg" alt="">
+        </a>
+                <!-- <a href="https://be0d591a-a-8e9718e0-s-sites.googlegroups.com/a/bbva.com/mx-so/3.png?attachauth=ANoY7crYoQKDOs01pAE7cryyw8pP-29EFL0H9Jt0cIOLIba6lWwefEznzmPkf3pvvQG2yoVi7l2HR_wzxp6Z6QeXq-NcHLGZ57mgEVDucRbLrs0NuHhwm4addkVu6RgfhVR5LZo0y4p0z1GsxPwB7lNleqm50w7ylc5kZ-EKqwOXirvQ898teTVhEWEePGzfhLJMDfUmaBsB&attredirects=0" target="_blank">
+          
+          <img class="actividades" src="https://be0d591a-a-8e9718e0-s-sites.googlegroups.com/a/bbva.com/mx-so/3.png?attachauth=ANoY7crYoQKDOs01pAE7cryyw8pP-29EFL0H9Jt0cIOLIba6lWwefEznzmPkf3pvvQG2yoVi7l2HR_wzxp6Z6QeXq-NcHLGZ57mgEVDucRbLrs0NuHhwm4addkVu6RgfhVR5LZo0y4p0z1GsxPwB7lNleqm50w7ylc5kZ-EKqwOXirvQ898teTVhEWEePGzfhLJMDfUmaBsB&attredirects=0" alt="">
+        </a>-->
+        <a href="https://www.acercandonos.com.mx/acercandonos/Gabriel(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Gabriel(0124).jpg" alt="">
+        </a>
+        <a href="https://www.acercandonos.com.mx/acercandonos/Guadalupe(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Guadalupe(0124).jpg" alt="">
+        </a>
+        
+        <a href="https://www.acercandonos.com.mx/acercandonos/Adriana(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Adriana(0124).jpg" alt="">
+        </a>
+                <a href="https://www.acercandonos.com.mx/acercandonos/Elena(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Elena(0124).jpg" alt="">
+        </a>
+        <a href="https://www.acercandonos.com.mx/acercandonos/Monica(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Monica(0124).jpg" alt="">
+        </a>
+        <a href="https://www.acercandonos.com.mx/acercandonos/Reyna(0124).jpg" target="_blank">
+          <!-- <img class="actividades" src="../img/lupita.png" alt=""> -->
+          <img class="actividades" src="https://www.acercandonos.com.mx/acercandonos/Reyna(0124).jpg" alt="">
+        </a>
+        
+      </div>
+  </div>
+
+  <div class="description" id="4"><div class="close">Cerrar Menú</div>                                     
+    <ul class="recursosgraficos">   
+      <li><a href="#">Infoteca del Conocimiento</a></li>
+      <li><a href="#">Videoteca del Conocimiento</a></li>
+      <li><a href="#">Revista Virtual</a></li>
+      <li><a href="#">Inducciones</a></li>
+    </ul>                                        
+  </div>
+
+  <div class="description" id="5"><div class="close"></div>Te Escuchamos</div>
+  </div>
+
+  <div class="description" id="6"><div class="close">Cerrar Menú</div>  
+  <p> <a href="https://forms.gle/2ZyJ14YYRubqhYu98" target="_blank"><img class="imgEscuchamos" src="../img/teescuchamos.png" alt=""></a> </p>                                                  
+  
+  
+  <!-- <button class="accordion">Pregunta: Sería importante contar con el organigrama a nivel Dirección, de todo el personal del CER, en ocasiones, se requieren apoyos interplazas ¿Tienen considerado, establecerlo en está plataforma?</button>
+  <div class="panel">
+          <p>Respuesta: Nos encontramos evaluando la posibilidad de crear una sección, que te ayudará con esta comunicación.</p>
+  </div>
+  <p class="accordion">Cualquier pregunta o comentario referente al site favor de contactar a Javier Téllez al mail franciscojavier.tellez.angele@bbva.com</p>
+  </div> -->
+  </div >
+  
+  <!-- <img class="banner" src="https://www.acercandonos.com.mx/acercandonos/Fondo_Home2.jpg" alt="">         -->
+      <!-- <img class="bannerRevista" src="https://www.acercandonos.com.mx/acercandonos/banner-boletin_2024.jpg" alt="">    -->
+      <!-- <img class="banner" src="https://www.acercandonos.com.mx/acercandonos/banner_2024.jpg" alt="">       -->
+        <!-- <div class="contenedor">                        
+                        <div class="slider">                                                             
+                                <div class="sliderchild">
+                                        <div class="imagecon">
+                                                Slide 1
+                                        </div>
+
+                                        <div class="imagecon">
+                                                Slide 2
+                                        </div>
+
+                                        <div class="imagecon">
+                                                Slide 3
+                                        </div>                                                                              
+
+                                        <div class="imagecon">
+                                                Slide 4
+                                        </div>                                                                              
+                                        <div class="imagecon">
+                                                Slide 5
+                                        </div>   
+                                </div>
+                        </div>          
+        </div>       -->
+        <!-- <div class="marquesina">
+                <h3>Entérate de lo que sucede en BBVA (<a class="letrablanca" href="https://bbva-communications.appspot.com/site-comunicacioninternaglobal/category/estrategia/360/" target="_blank">clic aquí)</a></h3>                                                              
+        </div>    -->
+</section>                                
+<!-- Termina Menu --> 
+
+   
+ 
+    <div class="contenido">
+        <h2>Simulador</h2>
+
+        <label for="saldo">Saldo *</label>
+        <input type="number" id="saldo" placeholder="Introduce el saldo" />
+
+        <label for="capacidad">Capacidad de Pago del Cliente *</label>
+        <input type="number" id="capacidad" placeholder="Introduce la capacidad de pago" />
+
+        <button id="agregarSaldo">Agregar</button>
+
+        <div class="resumen">
+            Suma de saldos: $<span id="sumaSaldos">0.00</span> | Capacidad de pago total: $<span id="sumaCapacidad">0.00</span>
+        </div>
+
+        <div class="oculto" id="restoComponentes">
+            <label for="periodos">Periodos *</label>
+            <select id="periodos" disabled>
+                <option value="" disabled selected>Seleccione un período</option>
+                <option value="12">12</option>
+                <option value="24">24</option>
+                <option value="36">36</option>
+                <option value="48">48</option>
+                <option value="60">60</option>
+            </select>
+
+            <label for="interes">Tasa de Interés *</label>
+            <select id="interes" disabled>
+                <option value="" disabled selected>Seleccione una tasa</option>
+                <option value="20">20%</option>
+                <option value="25">25%</option>
+                <option value="30">30%</option>
+            </select>
+
+            <button id="generarTabla" disabled>Generar Tabla</button>
+            <button id="limpiarTodo" style="background-color: #02A5A5;">Limpiar Todo</button>
+        </div>
+
+        <table id="tablaResultados">
+            <thead>
+                <tr>
+                    <th>Periodo</th>
+                    <th>Pago</th>
+                    <th>Intereses</th>
+                    <th>IVA 16%</th>
+                    <th>Pago + IVA</th>
+                    <th>Reducción al Capital</th>
+                    <th>Saldo</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <div class="espacio"></div> 
+    <script>
+        let saldoTotal = 0;
+        let capacidadTotal = 0;
+
+        document.getElementById("agregarSaldo").addEventListener("click", agregarSaldo);
+        document.getElementById("generarTabla").addEventListener("click", generarTabla);
+        document.getElementById("limpiarTodo").addEventListener("click", limpiarTodo);
+
+        // Al hacer clic en "Agregar", suma el saldo y la capacidad de pago, y habilita el resto de los componentes
+        function agregarSaldo() {
+            const saldo = parseFloat(document.getElementById("saldo").value);
+            const capacidad = parseFloat(document.getElementById("capacidad").value);
+
+            if (isNaN(saldo) || isNaN(capacidad)) {
+                alert("Por favor, ingresa valores válidos para el saldo y la capacidad de pago.");
+                return;
+            }
+
+            saldoTotal += saldo;
+            capacidadTotal += capacidad;
+
+            // Actualizar resumen
+            document.getElementById("sumaSaldos").innerText = saldoTotal.toFixed(2);
+            document.getElementById("sumaCapacidad").innerText = capacidadTotal.toFixed(2);
+
+            // Habilitar el resto de los componentes
+            document.getElementById("restoComponentes").classList.remove("oculto");
+            document.getElementById("periodos").disabled = false;
+            document.getElementById("interes").disabled = false;
+            document.getElementById("generarTabla").disabled = false;
+
+            // Limpiar los campos de entrada para el próximo crédito
+            document.getElementById("saldo").value = "";
+            document.getElementById("capacidad").value = "";
+        }
+
+        function generarTabla() {
+            const saldoInicial = saldoTotal;
+            const capacidadPago = capacidadTotal;
+            const periodos = parseInt(document.getElementById("periodos").value);
+            const tasaInteres = parseFloat(document.getElementById("interes").value);
+
+            if (saldoInicial === 0 || capacidadPago === 0 || isNaN(periodos) || isNaN(tasaInteres)) {
+                alert("Por favor, completa todos los campos antes de generar la tabla.");
+                return;
+            }
+
+            const tabla = document.querySelector("#tablaResultados tbody");
+            tabla.innerHTML = ""; // Limpiamos la tabla antes de generar nuevos datos
+
+            const interesMensual = tasaInteres / 100 / 12;
+            let saldo = saldoInicial;
+            let pagoMensual = (saldoInicial * interesMensual) / (1 - Math.pow(1 + interesMensual, -periodos));
+
+            for (let periodo = 1; periodo <= periodos; periodo++) {
+                const intereses = saldo * interesMensual;
+                const iva = intereses * 0.16;
+                const pagoConIva = pagoMensual + iva;
+                const reduccionCapital = pagoMensual - intereses;
+                saldo -= reduccionCapital;
+
+                // Añadir fila a la tabla
+                const fila = `
+                    <tr>
+                        <td>${periodo}</td>
+                        <td>${pagoMensual.toFixed(2)}</td>
+                        <td>${intereses.toFixed(2)}</td>
+                        <td>${iva.toFixed(2)}</td>
+                        <td>${pagoConIva.toFixed(2)}</td>
+                        <td>${reduccionCapital.toFixed(2)}</td>
+                        <td>${saldo > 0 ? saldo.toFixed(2) : '0.00'}</td>
+                    </tr>
+                `;
+                tabla.innerHTML += fila;
+            }
+        }
+
+        function limpiarTodo() {
+            saldoTotal = 0;
+            capacidadTotal = 0;
+            document.getElementById("saldo").value = "";
+            document.getElementById("capacidad").value = "";
+            document.getElementById("periodos").value = "";
+            document.getElementById("periodos").disabled = true;
+            document.getElementById("interes").value = "";
+            document.getElementById("interes").disabled = true;
+            document.getElementById("generarTabla").disabled = true;
+            document.getElementById("sumaSaldos").innerText = "0.00";
+            document.getElementById("sumaCapacidad").innerText = "0.00";
+            document.querySelector("#tablaResultados tbody").innerHTML = "";
+        }
+    </script>
+
+
+
+</div>
+</div>
+        
+                     
+        <div class="footer"><br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio. 
+          Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="legal.html"> condiciones de uso</a> del mismo. <br><br>
+        </div> 
+
+  <script type="module" src="../_src/main.js"></script>
+</body>
+<script>
+  const items = document.getElementsByClassName("item");
+  const clouses = document.getElementsByClassName('close');
+  for (close of clouses) {
+          close.addEventListener('click', event => {
+          console.log(event);
+          event.currentTarget.parentElement.style.display = 'none';
+          // event.toElement.parentElement.style.display = 'none';  Se cambió de toElement a currentTarget para que jale en firefox
+          });
+  }
+  for(let item of items){
+          
+          console.log(item);
+          item.addEventListener('click', event => {
+                  console.log(event);
+                  const descriptions = document.getElementsByClassName('description');
+                          for(desc of descriptions) {
+                          desc.style.display = 'none';
+                          }
+                  const viewElement = event.currentTarget.getAttribute('data-view');
+                  // const viewElement = event.toElement.getAttribute('data-view');
+                  const view = document.getElementById(viewElement);
+                  view.style.display = 'initial';
+          });
+  }
+
+  /*acordeon*/
+  var acc = document.getElementsByClassName("accordion");
+  var i;
+  for (i = 0; i < acc.length; i++) 
+  {
+          acc[i].addEventListener("click", 
+          function() 
+                  {
+                          this.classList.toggle("active");
+                          var panel = this.nextElementSibling;
+                          if (panel.style.maxHeight){
+                                  panel.style.maxHeight = null;
+                          } 
+                          else {
+                                  panel.style.maxHeight = panel.scrollHeight + "px";
+                          } 
+                  });
+  }
+  /*fin acordeon*/               
+
+</script>
+<!-- <script type="text/javascript" language="Javascript">
+
+
+  document.oncontextmenu = function(){return false}
+  
+  
+  </script> -->
+</html>

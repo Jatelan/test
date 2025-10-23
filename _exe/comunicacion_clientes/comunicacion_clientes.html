@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Piezas de Comunicación — aCERcándonos a la Red</title>
+
+  <!-- Estilos base -->
+  <link rel="stylesheet" href="/_css/general.css" />
+  <!-- Estilos de esta página -->
+  <link rel="stylesheet" href="/_exe/comunicacion_clientes/_css/comunicacion_clientes.css" />
+
+  <link rel="icon" href="/_img/LogoSinLetras.png" sizes="16x16" />
+
+  <!-- jQuery para cargar topbar/sidebar -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <!-- Top bar unificada -->
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <!-- Sidebar unificada -->
+    <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+    <!-- Contenido principal -->
+    <main id="main" tabindex="-1">
+      <!-- Banner -->      
+      <img class="bannerGeneral" src="https://www.acercandonos.com.mx/acercandonos/banner_mensajesclientes.jpg" alt="CER al Día">
+
+      <!-- Encabezado -->
+      <header class="intro">
+        <h1>Piezas de Comunicación</h1>
+        <p class="lead">
+          Elige una categoría para visualizar el catálogo correspondiente.
+        </p>
+      </header>
+
+      <!-- Selector -->
+      <section class="selector">
+        <label for="monthSelector">Selecciona una opción:</label>
+        <select id="monthSelector">
+          <option value="viviendas">Viviendas Deshabitadas</option>
+          <option value="siniestros">Siniestros</option>
+          <option value="despachos">Despachos</option>
+          <option value="cv_m1_m4">Cartera Vencida mora 1 a 4</option>
+          <option value="cv_mayor_m4">Cartera Vencida mora mayor a 4</option>
+          <option value="sms">Mensajes SMS (PDF)</option>
+        </select>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="catalog" class="catalog-wrapper" aria-live="polite"></section>
+
+      <!-- Pie del área de contenido -->
+      <footer class="page-footer">
+        <p>
+          Todos los derechos reservados. Prohibida la copia o reproducción
+          total o parcial no autorizada de la información contenida en este sitio.
+          Al entrar aceptas las
+          <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Inyección de topbar y sidebar -->
+  <script>
+    $(function(){
+      $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+    });
+  </script>
+
+  <!-- JS global -->
+  <script type="module" src="/_src/general.js"></script>
+  <!-- JS de esta página -->
+  <script type="module" src="/_exe/comunicacion_clientes/_js/comunicacion_clientes.js"></script>
+</body>
+</html>

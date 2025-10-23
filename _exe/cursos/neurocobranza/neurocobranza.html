@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Técnicas de Neurocobranza – aCERcándonos</title>
+
+  <link rel="icon" type="image/png" href="/_img/favicon.png"/>
+  <link rel="stylesheet" href="/_css/general.css"/>
+  <link rel="stylesheet" href="./_css/neurocobranza.css"/>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script type="module" src="/_src/general.js"></script>
+
+  <!-- Asegura layout 25/75 como el resto del sitio -->
+  <style>
+    @media (min-width:768px){
+      #container { display:flex; }
+      #side-bar { flex:0 0 25%; min-height:82vh; }
+      main      { flex:1 1 0;    min-height:82vh; padding:20px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <main>
+      <!-- Banner homogéneo -->
+      <img class="hero-banner"
+           src="https://www.acercandonos.com.mx/acercandonos/banner_neurocobranza.jpg"
+           alt="Técnicas de Neurocobranza">
+
+      <!-- Intro tiles (2 azules al 45% + 10% gap → controlado por CSS del curso) -->
+      <section class="intro-tiles">
+        <article class="tile tile-blue">
+          <h3>Video de Bienvenida</h3>
+          <p>Mensaje inicial con la estructura del curso.</p>
+          <p><a class="btn-link" target="_blank"
+                href="https://drive.google.com/file/d/12U9S32E-ewX8k4tX5EoMYiJc2KRFYxc7/preview">Ver</a></p>
+        </article>
+
+        <article class="tile tile-blue">
+          <h3>Guía del Curso</h3>
+          <p>Documento base con el contenido de Neurocobranza.</p>
+          <p><a class="btn-link" target="_blank"
+                href="https://drive.google.com/file/d/1ioILcPnTgk30p0yLCB4Z9QvdvxVlXKxa/preview">Abrir</a></p>
+        </article>
+      </section>
+
+      <h1 class="page-title">Técnicas de Neurocobranza para una negociación efectiva</h1>
+
+      <!-- Bloques (rejilla 4) -->
+      <section class="course-grid">
+        <a class="card" href="./bloque1.html">
+          <div class="card-img" style="background-image:url('https://www.acercandonos.com.mx/acercandonos/hexagonos.png')"></div>
+          <div class="card-body">
+            <h3>Bloque 1</h3>
+            <p>La Neurolingüística y el manejo de objeciones.</p>
+          </div>
+        </a>
+
+        <a class="card" href="./bloque2.html">
+          <div class="card-img" style="background-image:url('https://www.acercandonos.com.mx/acercandonos/banner_neurocobranza.jpg')"></div>
+          <div class="card-body">
+            <h3>Bloque 2</h3>
+            <p>La Neuropercepción y su impacto positivo.</p>
+          </div>
+        </a>
+
+        <a class="card" href="./bloque3.html">
+          <div class="card-img" style="background-image:url('https://www.acercandonos.com.mx/acercandonos/curso-ccc.jpg')"></div>
+          <div class="card-body">
+            <h3>Bloque 3</h3>
+            <p>Estrategias de neuronegociación efectiva.</p>
+          </div>
+        </a>
+
+        <a class="card" href="./bloque4.html">
+          <div class="card-img" style="background-image:url('https://www.acercandonos.com.mx/acercandonos/estrellas.png')"></div>
+          <div class="card-body">
+            <h3>Bloque 4</h3>
+            <p>La neurociencia y sus factores emocionales.</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- <div class="footer">
+        <br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio.
+        Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="/_exe/base/legal.html">condiciones de uso</a> del mismo. <br><br>
+      </div> -->
+    </main>
+  </div>
+
+  <script>
+    $(function(){
+      $("#top-bar").load("/_components/topbar.html?ts="+Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts="+Date.now());
+    });
+  </script>
+</body>
+</html>

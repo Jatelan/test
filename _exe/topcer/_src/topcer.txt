@@ -1,0 +1,80 @@
+const requestURL ="_src/ganadores.json";
+const request = new XMLHttpRequest();
+request.open("GET", requestURL);
+request.responseType = "json";
+request.send();
+//Función que carga la base JSON de ganadores
+function onLoad(){
+  const ganadores = request.response;
+  return ganadores;
+}
+$( document ).ready(function() {
+  //Función que muestra los ganadores de cada categoría
+  $('#barra-dir div').click(function(){
+    $('#barra-dir div').removeClass('select');
+    const ganadores=onLoad();
+    var cont=0;
+    var respuesta="";
+    var categoria=$('#dvMenu-categoria').attr('data-categoria');
+    var direccion=$(this).attr('data-menu');
+    $(this).addClass('select');
+    var mes=$('#pmes').val();
+    for (var i = 0; i < ganadores.length; i++) {
+      if(direccion==ganadores[i].direccion && categoria==ganadores[i].categoria && mes==ganadores[i].mes){
+        cont ++;
+        if(ganadores[i].puesto=='Gerente'){
+          respuesta +='<div class="ganador"><img src="https://www.acercandonos.com.mx/topcer/fotosTC/'+ganadores[i].nempleado+'.png"   onerror="javascript: this.src=\'https://www.acercandonos.com.mx/topcer/fotosTC/No-Profile-Pic.png\'"  class="cgreen" alt="foto">';
+        }else if(ganadores[i].puesto=='Embajador BECO'){
+          respuesta +='<div class="ganador"><img style="position: absolute;width: 50px;" src="_img/brain.png" alt="brain"><img src="https://www.acercandonos.com.mx/topcer/fotosTC/'+ganadores[i].nempleado+'.png"   onerror="javascript: this.src=\'https://www.acercandonos.com.mx/topcer/fotosTC/No-Profile-Pic.png\'"  class="crosa" alt="foto">';
+        }else{
+          respuesta +='<div class="ganador"><img src="https://www.acercandonos.com.mx/topcer/fotosTC/'+ganadores[i].nempleado+'.png"   onerror="javascript: this.src=\'https://www.acercandonos.com.mx/topcer/fotosTC/No-Profile-Pic.png\'"  class="cblue" alt="foto">';
+        } 
+        respuesta +='<p class="nombre bold">'+ganadores[i].nombre+'</p>';
+        if(ganadores[i].puesto=='Gerente'){
+          respuesta +='<p class="puesto gerente">'+ganadores[i].puesto+'</p>';
+        }else if(ganadores[i].puesto=='Embajador BECO'){
+          respuesta +='<p class="puesto embajador">'+ganadores[i].puesto+'</p>';
+        }else{
+          respuesta +='<p class="puesto">'+ganadores[i].puesto+'</p>';
+        } 
+        respuesta +='<p class="oficina">'+ganadores[i].oficina+'</p></div>';
+      }
+    }
+    if(cont>0){
+      $('#ganadores').html(respuesta);
+    }else{
+      $('#ganadores').html('<div class="alerta">No hay ganadores para esta categoría.</div>');
+    }
+    
+  });
+  //Clic en menú principal
+  $('.itemTC').click(function(){
+    var categoria=$(this).attr('data-categoria');
+    if(categoria=='Virtuoso' || categoria=='Premier' || categoria=='Excelencia'){
+      $('#dvCortina').hide();
+      $('#dvCategoriatop').show();
+      $('#dvMenu-categoria').attr('data-categoria',categoria);
+      $('#col1 img').attr('src','https://www.acercandonos.com.mx/topcer/_img/circulo-'+categoria+'.png');
+      if(categoria=='Virtuoso'){
+        $('#combo').html('Mes:<select id="pmes"><option value="Enero">Enero 2024</option><option value="Febrero">Febrero 2024</option><option value="Marzo">Marzo 2024</option><option value="Abril">Abril 2024</option><option value="Mayo">Mayo 2024</option><option value="Junio">Junio 2024</option><option value="Julio">Julio 2024</option><option value="Agosto">Agosto 2024</option><option value="Septiembre">Septiembre 2024</option><option value="Octubre">Octubre 2024</option><option value="Noviembre">Noviembre 2024</option><option value="Diciembre" selected="selected">Diciembre 2024</option></select>');
+        $('#frase').html('El éxito no es casualidad, es el resultado de tu arduo trabajo.<br>¡Felicidades por tu desempeño!');
+      }else if(categoria=='Premier'){
+        $('#combo').html('Trimestre:<select id="pmes"><option value="Enero, Febrero y Marzo">Enero, Febrero y Marzo 2024</option><option value="Abril, Mayo y Junio">Abril, Mayo y Junio 2024</option><option value="Julio, Agosto y Septiembre">Julio, Agosto y Septiembre 2024</option><option value="Octubre, Noviembre y Diciembre" selected="selected">Octubre, Noviembre y Diciembre</option></select>');
+        $('#frase').html('La constancia, es la clave del éxito.<br> ¡Gracias por tu compromiso y felicidades por tu desempeño!');
+      }else if(categoria=='Excelencia'){
+        $('#combo').html('Semestre:<select id="pmes"><option value="Enero - Junio 2024">Primer semestre 2024</option><option value="Julio - Diciembre 2024" selected="selected">Segundo semestre 2024</option></select>');
+        $('#frase').html('La constancia, es la clave del éxito.<br> ¡Gracias por tu compromiso y felicidades por tu desempeño!');
+      }
+      //Evento onChange del select del mes la categoria virtuoso
+      $('#pmes').on('change', function() {
+        $('#trigger').click();
+      });
+      $('#trigger').click();
+    }
+  });
+  //clic volver al inicio
+  $('#logop').click(function(){
+    $('#dvCortina').show();
+    $('#dvCategoriatop').hide();
+  });
+});

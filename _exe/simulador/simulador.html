@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador — aCERcándonos</title>
+
+  <!-- Estilos globales del sitio -->
+  <link rel="stylesheet" href="/_css/general.css" />
+
+  <!-- Estilos de esta página -->
+  <link rel="stylesheet" href="/_exe/simulador/_css/simulador.css" />
+
+  <link rel="icon" href="/_img/favicon.png" sizes="16x16" />
+
+  <!-- jQuery SIN type="module" (requerido para $.load de topbar/aside) -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <!-- Topbar unificado -->
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <!-- Sidebar unificado -->
+    <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+    <!-- Contenido principal -->
+    <main id="main" tabindex="-1">
+      <header class="page-header">
+        <h1>Simulador</h1>
+        <p class="lead">
+          Calcula el plan de pagos con interés + IVA a partir de tu saldo y capacidad de pago.
+        </p>
+      </header>
+
+      <section class="simu-card" aria-labelledby="form-sim-title">
+        <h2 id="form-sim-title" class="sr-only">Parámetros de simulación</h2>
+
+        <form id="form-simulador" novalidate>
+          <div class="field">
+            <label for="saldo">Saldo <span aria-hidden="true">*</span></label>
+            <input type="number" id="saldo" inputmode="decimal" min="0" step="0.01"
+                   placeholder="Ej. $150,000" aria-describedby="help-saldo" required />
+            <small id="help-saldo" class="hint">Ingresa el saldo del crédito a considerar.</small>
+          </div>
+
+          <div class="field">
+            <label for="capacidad">Capacidad de pago del cliente <span aria-hidden="true">*</span></label>
+            <input type="number" id="capacidad" inputmode="decimal" min="0" step="0.01"
+                   placeholder="Ej. $5,000" aria-describedby="help-capacidad" required />
+            <small id="help-capacidad" class="hint">Monto mensual disponible para el pago.</small>
+          </div>
+
+          <div class="actions">
+            <button type="button" id="agregarSaldo" class="btn primary">Agregar</button>
+            <button type="button" id="limpiarTodo" class="btn ghost">Limpiar todo</button>
+          </div>
+        </form>
+
+        <p class="resumen" aria-live="polite">
+          Suma de saldos: <strong id="sumaSaldos">$0.00</strong> ·
+          Capacidad total: <strong id="sumaCapacidad">$0.00</strong>
+        </p>
+
+        <div id="bloque-parametros" class="bloque-params" hidden>
+          <div class="field trio">
+            <div>
+              <label for="periodos">Periodos <span aria-hidden="true">*</span></label>
+              <select id="periodos" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="12">12</option>
+                <option value="24">24</option>
+                <option value="36">36</option>
+                <option value="48">48</option>
+                <option value="60">60</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="interes">Tasa de interés (anual) <span aria-hidden="true">*</span></label>
+              <select id="interes" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="20">20%</option>
+                <option value="25">25%</option>
+                <option value="30">30%</option>
+              </select>
+            </div>
+
+            <div class="cta-right">
+              <button type="button" id="generarTabla" class="btn primary" disabled>Generar tabla</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="tabla-title" class="tabla-card">
+        <h2 id="tabla-title" class="sr-only">Tabla de resultados</h2>
+        <div class="tabla-wrap">
+          <table id="tablaResultados">
+            <thead>
+              <tr>
+                <th scope="col">Periodo</th>
+                <th scope="col">Pago</th>
+                <th scope="col">Intereses</th>
+                <th scope="col">IVA 16%</th>
+                <th scope="col">Pago + IVA</th>
+                <th scope="col">Reducción a capital</th>
+                <th scope="col">Saldo</th>
+              </tr>
+            </thead>
+            <tbody><!-- filas dinámicas --></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <p>
+          Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada
+          de la información contenida en este sitio. Al entrar aceptas las
+          <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Inyección de componentes compartidos (cache-busting con ?ts=) -->
+  <script>
+    $(function () {
+      $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+    });
+  </script>
+
+  <!-- JS global del sitio -->
+  <script type="module" src="/_src/general.js"></script>
+
+  <!-- JS específico de la página -->
+  <script src="/_exe/simulador/_js/simulador.js"></script>
+</body>
+</html>

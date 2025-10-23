@@ -1,0 +1,45 @@
+/* Banner ancho completo */
+.bannerRevista{width:100%;height:auto;display:block;border-radius:16px;}
+
+/* Encabezado */
+.hero{text-align:center;margin:10px 0 24px;}
+.hero h1{font-size:2rem;color:#001F54;margin:0 0 6px;}
+.hero p{color:#3b6ea5;margin:0;}
+
+/* Contenedor de tarjetas */
+.card-container{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:20px;
+  max-width:1200px;margin:0 auto 24px;padding:0 8px;
+}
+
+/* Tarjeta */
+.card-ruta{
+  background:#fff;width:280px;border-radius:16px;
+  box-shadow:0 4px 12px rgba(0,0,0,.12);
+  text-align:center;padding:20px;transition:.2s transform,.2s box-shadow;min-height:300px;
+}
+.card-ruta:hover{transform:translateY(-3px);}
+
+.card-icon{font-size:50px;margin-bottom:12px;}
+.card-ruta h2{color:#005C43;font-size:1.2rem;margin:0 0 8px;}
+.card-ruta p{color:#444;line-height:1.4;margin:0 0 14px;}
+
+/* Botones */
+.btn{
+  display:inline-block;background:#4285f4;color:#fff;text-decoration:none;
+  padding:10px 20px;border-radius:8px;font-weight:700;transition:.2s background;
+}
+.btn:hover{background:#3367d6;}
+
+.btn-hoja{
+  display:block;margin:0 auto 40px;padding:14px 28px;font-size:18px;
+  border:0;border-radius:10px;background:#34a853;color:#fff;font-weight:800;cursor:pointer;transition:.2s background;
+}
+.btn-hoja:hover{background:#2c8c46;}
+
+
+
+/* Responsive */
+@media (max-width:600px){
+  .card-ruta{width:92%;}
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Herramientas para una Recuperación efectiva | aCERcándonos</title>
+
+    <link rel="icon" type="image/png" href="/_img/favicon.png"/>
+    <link rel="stylesheet" href="/_css/general.css"/>
+    <link rel="stylesheet" href="./_css/herramientas.css"/>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+    <div id="top-bar"></div>
+
+    <div id="container">
+        <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+        <main>
+            <img class="bannerGeneral"
+                 src="https://www.acercandonos.com.mx/acercandonos/banner-herramientas.png"
+                 alt="Herramientas para una Recuperación efectiva">
+
+            <section class="course-section">
+                <figure class="course-image">
+                    <img src="https://www.acercandonos.com.mx/acercandonos/guia-herramientas.png" alt="Guía del curso">
+                </figure>
+            
+                <div class="course-content">
+                    <div class="intro-card">
+                        <h1>Herramientas para una Recuperación efectiva</h1>
+                        <p>
+                            Refuerza y adquiere conocimientos para el desarrollo de habilidades socioemocionales
+                            y genera valor en tu gestión de Recuperación.
+                        </p>
+                    </div>
+
+                    <div class="grid-temas">
+                        <a class="t-card" href="./unidad1.html">
+                            <div class="t-body">
+                                <h3>El poder de la Comunicación asertiva</h3>
+                                <p>Claves y prácticas para construir acuerdos efectivos.</p>
+                            </div>
+                            <span class="t-tag">Unidad 1</span>
+                        </a>
+
+                        <a class="t-card" href="./unidad2.html">
+                            <div class="t-body">
+                                <h3>Habilidades Socioemocionales en la gestión</h3>
+                                <p>Autogestión, empatía y regulación emocional en Recuperación.</p>
+                            </div>
+                            <span class="t-tag">Unidad 2</span>
+                        </a>
+
+                        <a class="t-card" href="./unidad3.html">
+                            <div class="t-body">
+                                <h3>Estrategias de Negociación (Neurocobranza)</h3>
+                                <p>Principios de neurociencia aplicados a la negociación.</p>
+                            </div>
+                            <span class="t-tag">Unidad 3</span>
+                        </a>
+
+                        <a class="t-card" href="./unidad4.html" target="_blank" rel="noopener">
+                            <div class="t-body">
+                                <h3>Factores clave para una Recuperación exitosa</h3>
+                                <p>Checklist final y buenas prácticas para tu día a día.</p>
+                            </div>
+                            <span class="t-tag">Unidad 4</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- <footer class="page-footer">
+                <p>
+                    Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada.
+                    Al entrar aceptas las <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+                </p>
+            </footer> -->
+        </main>
+    </div>
+
+    <script>
+        // Inyección de topbar y sidebar (cache-busting)
+        $(function(){
+            $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+            $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+        });
+    </script>
+    <script src="./_js/hre.js"></script>
+</body>
+</html>

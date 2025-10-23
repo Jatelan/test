@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aCERcándonos a la Red</title>
+  <style>
+    :root {
+      --azul-oscuro: #002395;
+      --azul-medio: #0033a0;
+      --azul-claro: #e0f2ff;
+      --azul-modulo: #f0f8ff;
+      --texto-azul: #002395;
+      --texto-gris: #5a6a7b;
+      --aqua-hover: #8BE1E9;
+      --radio-card: 20px;
+      --altura-miniatura: 170px;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      background-color: var(--azul-oscuro);
+      color: white;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-weight: 600;
+      font-size: 1.1em;
+    }
+
+    .header-usuario {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-usuario img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    main {
+      padding: 25px;
+    }
+
+    /* === Banner Aprendamos === */
+    .banner-aprendamos {
+      background-color: #85C8FF;
+      border-radius: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      position: relative;
+      margin: 40px auto 30px;
+      max-width: 1000px;
+      flex-wrap: wrap;
+    }
+
+    .banner-contenido {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .titulo {
+      width: 25%;
+      min-width: 200px;
+    }
+
+    .titulo img {
+      width: 150%;
+      height: auto;
+    }
+
+    .libros {
+      width: 20%;
+      max-width: 200px;
+      transform: translateY(10%);
+    }
+
+    .libros img {
+      width: 100%;
+      height: auto;
+    }
+
+    .descripcion {
+      width: 40%;
+      color: #00336e;
+      font-weight: bold;
+      line-height: 1.1;
+      font-size: 1.22em;
+      min-width: 280px;
+    }
+
+    .descripcion .resaltado {
+      color: white;
+    }
+
+    .esfera {
+      position: absolute;
+      z-index: 2;
+    }
+
+    .esfera1 {
+      top: 10%;
+      left: 5%;
+      width: 25px;
+      height: 25px;
+    }
+
+    .esfera2 {
+      top: 72%;
+      left: 26%;
+      width: 50px;
+      height: 50px;
+    }
+
+    .esfera3 {
+      top: -10%;
+      left: 48%;
+      width: 35px;
+      height: 35px;
+    }
+
+    /* === Categorías === */
+    .categorias-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 40px auto 30px;
+      max-width: 1000px;
+    }
+
+    .categoria {
+      background-color: var(--azul-medio);
+      color: white;
+      border-radius: var(--radio-card);
+      padding: 20px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+      border: 2px solid transparent;
+      
+    }
+
+    .categoria img {
+      width: 48px;
+      transform: scale(1.4);
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    .categoria.active,
+    .categoria:hover {
+      background-color: white;
+      color: var(--azul-medio);
+      border: 2px solid var(--azul-medio);
+      transform: translateY(-0.4px);
+      box-shadow: 0 8px 15px rgba(0, 51, 160, 0.2);
+    }
+
+    /* === Otros Contenidos === */
+    .seccion-contenidos h2 {
+      text-align: center;
+      font-size: 2em;
+      color: var(--texto-azul);
+      margin-bottom: 30px;
+    }
+
+    .grid-contenidos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin: 40px auto 50px;
+      max-width: 1000px;
+    }
+
+    .modulo-contenido {
+      background-color: #F7F8F8;
+      border-radius: var(--radio-card);
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .modulo-contenido:hover {
+      background-color: var(--aqua-hover);
+      transform: translateY(-0.4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+    }
+
+    .miniatura-imagen {
+    width: 90%;               /* ← para respetar margen horizontal */
+    height: 160px;
+    margin: 5%;               /* ← margen de 5% en los 4 lados */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    border-radius: var(--radio-card);
+    box-sizing: border-box;
+    }
+
+    .icono-centrado {      
+      height: 48px;
+      padding: 8px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      transition: transform 0.3s ease;
+    }
+
+    .modulo-contenido:hover .icono-centrado {
+      transform: translate(-50%, -50%) scale(1.1);      
+    }
+
+    .modulo-info {
+      padding: 25px 20px;
+      text-align: center;
+    }
+
+    .modulo-info h3 {
+      margin: 0 0 10px;
+      font-size: 1.1em;
+      color: var(--texto-azul);
+    }
+
+    .modulo-info p {
+      margin: 0;
+      font-size: 0.9em;
+      color: var(--texto-gris);
+      line-height: 1.4;
+    }
+
+    .icono-pdf {
+      width: 14px;
+      height: 14px;
+      vertical-align: middle;
+      margin-left: 4px;
+    }
+
+    @media (max-width: 768px) {
+      .banner-contenido {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .titulo, .libros, .descripcion {
+        width: 100% !important;
+      }
+
+      .esfera {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-logo">
+    <span>aCERcándonos a la Red</span>
+  </div>
+  <div class="header-usuario">
+    <span>Brenda Citlali Hernández Garnica</span>
+    <img src="https://i.pravatar.cc/150?u=brenda" alt="Foto de perfil de Brenda">
+  </div>
+</header>
+
+<main>
+  <section class="banner-aprendamos">
+    <div class="banner-contenido">
+      <div class="titulo">
+        <img src="./recursos/aprendamos_titulo_texto.png" alt="Título: Aprendamos">
+      </div>
+      <div class="libros">
+        <img src="./recursos/aprendamos_libro.png" alt="Ilustración de libros">
+      </div>
+      <div class="descripcion">
+        <p>
+          Aquí encontrarás contenido sobre portafolio de productos y herramientas para fortalecer tu gestión.
+          <span class="resaltado">Encuentra videos, presentaciones e información</span> práctica en un sólo lugar.
+        </p>
+      </div>
+    </div>
+    <img class="esfera esfera1" src="./recursos/aprendamos_esfera_1.png" alt="">
+    <img class="esfera esfera2" src="./recursos/aprendamos_esfera_1.png" alt="">
+    <img class="esfera esfera3" src="./recursos/aprendamos_esfera_2.png" alt="">
+  </section>
+
+  <section class="categorias-container">
+    <div class="categoria">
+      <img src="./recursos/aprendamos_icono_hipotecario.png" alt="Hipotecario">
+      <span>Hipotecario</span>
+    </div>
+    <div class="categoria">
+      <img src="./recursos/aprendamos_icono_tarjeta.png" alt="Tarjeta de Crédito">
+      <span>Tarjeta de Crédito</span>
+    </div>
+    <div class="categoria">
+      <img src="./recursos/aprendamos_icono_auto.png" alt="Auto">
+      <span>Auto</span>
+    </div>
+    <div class="categoria">
+      <img src="./recursos/aprendamos_icono_credito_personal.png" alt="Crédito Personal">
+      <span>Crédito Personal</span>
+    </div>
+  </section>
+
+  <section class="seccion-contenidos">
+    <h2>Otros contenidos</h2>
+    <div class="grid-contenidos">
+
+      <div class="modulo-contenido">
+        <div class="miniatura-imagen" style="background-image: url('./recursos/aprendamos_cobranza_5.png');">
+          <img class="icono-centrado" src="./recursos/aprendamos_icono_libro.png" alt="Icono libro" />
+        </div>
+        <div class="modulo-info">
+          <h3>Proceso de Gestión de Cobranza</h3>
+          <p>
+            En esta guía de actuación, conoce el correcto proceso de cobranza, desde la planeación, presentación y despedida hasta el seguimiento.            
+          </p>
+        </div>
+      </div>
+
+      <div class="modulo-contenido">
+        <div class="miniatura-imagen" style="background-image: url('./recursos/aprendamos_cobranza_5.png');">
+          <img class="icono-centrado" src="./recursos/aprendamos_icono_compu.png" alt="Icono presentación" />
+        </div>
+        <div class="modulo-info">
+          <h3>Proceso de Gestión de Cobranza</h3>
+          <p>
+            En esta guía de actuación, conoce el correcto proceso de cobranza, desde la planeación, presentación y despedida hasta el seguimiento.             
+          </p>
+        </div>
+      </div>
+
+      <div class="modulo-contenido">
+        <div class="miniatura-imagen" style="background-image: url('./recursos/aprendamos_cobranza_5.png');">
+          <img class="icono-centrado" src="./recursos/aprendamos_icono_play.png" alt="Icono video" />
+        </div>
+        <div class="modulo-info">
+          <h3>Proceso de Gestión de Cobranza</h3>
+          <p>
+            En esta guía de actuación, conoce el correcto proceso de cobranza, desde la planeación, presentación y despedida hasta el seguimiento.             
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

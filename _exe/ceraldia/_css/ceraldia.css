@@ -1,0 +1,142 @@
+/* --- Ajustes base para el layout global existente --- */
+@media (min-width: 768px){
+  #container { display: flex; }
+  #side-bar { flex: 0 0 25%; min-height: 82vh; }
+  main      { flex: 1 1 0;   min-height: 82vh; }
+}
+
+/* --- Estilos específicos de CER al Día --- */
+.bannerCaD{
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.marquesina{
+  background: #001391 ;
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin: 0 0 20px 0;
+}
+.marquesina .letrablanca{ color:#fff; text-decoration: underline; }
+
+.nota-acceso{
+  margin: 0 0 16px 0;
+  color: #123;
+}
+
+/* Contenedor de la revista y rejilla de ediciones */
+.contenedorRevista{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+.revistaActual{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #00000010;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.sizeRevista{
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Rejilla de tarjetas (ediciones) */
+.panelRevista{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* --- Tarjetas con flip --- */
+/* Contenedor con perspectiva */
+.flip-container{
+  perspective: 1000px;
+  width: 170px;
+  height: 220px;
+  margin: 8px;
+}
+.flipper{
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .6s;
+}
+.flip-container:hover .flipper{ transform: rotateY(180deg); }
+
+/* Caras */
+.frontcad, .backcad{
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+.frontcad{
+  position: relative;
+  width: 170px;
+  height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: url('https://www.acercandonos.com.mx/acercandonos/ceraldiafront.png')
+              top center / cover no-repeat;
+  color: #fff;
+}
+
+/* Texto Edición centrado horizontal y colocado en el espacio deseado */
+.frontcad .leyenda-edicion {
+  position: absolute;
+  top: 38px;                /* ajusta fino: mueve + o - px hasta que quede perfecto */
+  left: 20px;
+  right: 0;
+  text-align: left;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,.5);
+  pointer-events: none;     /* no bloquea hover del flip */
+}
+
+.backcad{
+  transform: rotateY(180deg);
+  background: #001391 url('https://cdn-icons-png.flaticon.com/512/822/822153.png') center/55% no-repeat;
+  color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+  display: flex;
+  justify-content: center;   /* centrado horizontal */
+  align-items: flex-end;     /* abajo */
+  padding-bottom: 22px;      /* separación desde el borde */
+}
+
+.backcad a{
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+}
+
+.backcad a:hover{
+  background: #ffffff20;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 767px){
+  .panelRevista{
+    justify-content: center;
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Título de la sección</title>
+
+  <!-- Estilos globales y de la sección -->
+  <link rel="icon" href="/_img/favicon.jpg" type="image/jpg"/>
+  <link rel="stylesheet" href="/_css/general.css"/>
+
+  <!-- (Opcional) CSS propio de esta sección -->
+  <link rel="stylesheet" href="/_exe/mi-seccion/_css/mi-seccion.css"/>
+
+  <!-- JS global -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <!-- AQUÍ SOLO VA EL CONTENIDO de tu página -->
+    <main>
+      <!-- Pega aquí el HTML del contenido (sin el header/menus viejos) -->
+      <h1>Título de la página</h1>
+      <p>Contenido…</p>
+    </main>
+  </div>
+
+  <script>
+    $(function(){
+      $("#side-bar").load("/_components/sidebar.html"); // aside unificado
+    });
+  </script>
+</body>
+</html>

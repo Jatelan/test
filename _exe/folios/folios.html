@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Folios ATC — aCERcándonos</title>
+
+  <!-- Estilos base del sitio -->
+  <link rel="stylesheet" href="/_css/general.css" />
+  <!-- Estilos de esta página -->
+  <link rel="stylesheet" href="/_exe/folios/_css/folios.css" />
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/_img/favicon.png" />
+
+  <!-- jQuery SIN type="module" (necesario para $.load de los componentes) -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- JS global (inyecta topbar y sidebar; eventos comunes) -->
+  <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+  <!-- Top bar unificada -->
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <!-- Sidebar unificada -->
+    <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+    <!-- Contenido principal -->
+    <main id="main" tabindex="-1">
+      <header class="page-header">
+        <h1>Folios de atención</h1>
+        <p class="lead">
+          Por este medio podrás generar folios de atención para registrar la visita de nuestros clientes y que puedan contestar la encuesta NPS.
+        </p>
+      </header>
+
+      <section class="card center">
+        <button id="btn-gfolio" class="btn primary" type="button" aria-describedby="ayuda-folio">
+          Generar folio
+        </button>
+        <p id="ayuda-folio" class="help">
+          Al generar, verás el folio y podrás abrir la BSC con el folio prellenado.
+        </p>
+
+        <div id="dvLink" class="result" hidden>
+          <p>El folio asignado es:</p>
+          <p id="p-newfolio" class="folio" aria-live="polite"></p>
+
+          <div class="actions">
+            <a id="linkBSC" class="btn dark" href="#" target="_blank" rel="noopener noreferrer">Llena la BSC</a>
+            <!-- <button id="btn-copiar" class="btn" type="button">Copiar folio</button> -->
+            <button id="btn-refrescar" class="btn" type="button">Refrescar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- <footer class="page-footer">
+        <p>
+          Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada.
+          Al entrar a este sitio aceptas las <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+        </p>
+      </footer> -->
+    </main>
+  </div>
+
+  <!-- Lógica específica de esta página -->
+  <script type="module" src="/_exe/folios/_js/folios.js"></script>
+
+  <!-- Inyección de componentes compartidos (con cache-busting) -->
+  <script>
+    $(function () {
+      $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+/* ===== Contenedor principal para la imagen y el contenido ===== */
+.course-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 10px 0 24px;
+    align-items: stretch; /* Esto hará que ambos contenedores tengan la misma altura */
+}
+
+/* ===== Estilos para la IMAGEN (lado izquierdo) ===== */
+.course-image {
+    margin: 0;
+    position: relative; /* Necesario para que la imagen se posicione dentro */
+    background: #001391; /* El color de fondo azul de la imagen */
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+    overflow: hidden;
+    height: 100%; /* Asegura que el contenedor ocupe todo el espacio disponible */
+}
+
+.course-image img {
+    width: 100%;
+    max-height: 100%; /* La imagen no se desbordará */
+    object-fit: contain; /* Ajusta la imagen manteniendo su proporción */
+    display: block;
+    border-radius: 16px; /* Borde de la imagen */
+    position: absolute; /* Para que la imagen se posicione de forma independiente */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centra la imagen perfectamente */
+}
+
+/* ===== Estilos para el CONTENIDO (lado derecho) ===== */
+.course-content {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+    padding: 20px;
+    display: flex; /* Añadido para que el contenido se organice mejor */
+    flex-direction: column;
+}
+
+/* El resto del código CSS se mantiene igual... */
+
+.intro-card {
+    margin-bottom: 20px;
+}
+
+.intro-card h2 {
+    margin: 0 0 8px;
+    font-family: 'BSBold', system-ui, sans-serif;
+    color: #001391;
+    font-size: 1.5rem;
+}
+
+.intro-card p {
+    margin: 0;
+}
+
+/* ===== Intro tiles (45% / 10% / 45%) ===== */
+.intro-tiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 16px 0 24px;
+}
+
+.intro-tiles .tile {
+    background: #101d91;
+    color: #fff;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .12);
+}
+
+.intro-tiles .tile h3 {
+    margin: 0 0 6px;
+    font-family: 'BSBold', system-ui, sans-serif;
+}
+
+.intro-tiles .actions {
+    margin-top: 10px;
+}
+
+/* ===== Módulos (pills) ===== */
+.pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 20px;
+}
+
+.pill {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #e6eefc;
+    border-radius: 999px;
+    color: #001391;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pill:hover {
+    filter: brightness(.97);
+}
+
+/* ===== Grid de principios ===== */
+.grid-principios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.p-card {
+    background: #f7f9ff;
+    border: 1px solid #e3e8ff;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #001391;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .04);
+    transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+
+.p-card img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.p-card:hover {
+    transform: translateY(-2px);
+    background: #eef3ff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, .08);
+}
+
+/* --- */
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 1100px) {
+    .course-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .intro-tiles {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-principios {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-principios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-principios {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Botones (usa paleta del sitio) */
+.btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-family: 'BSBold', system-ui, sans-serif;
+    cursor: pointer;
+    background: #e6eefc;
+    color: #001391;
+    text-decoration: none;
+}
+
+.btn.primary {
+    background: #2DCCCD;
+    color: #fff;
+}
+
+.btn:hover {
+    filter: brightness(.97);
+}
+
+/* Footer local */
+.page-footer {
+    margin: 24px 0 0;
+    padding: 12px 16px;
+    background: #001391;
+    color: #fff;
+    border-radius: 12px;
+}
+
+.page-footer a {
+    color: #fff;
+    text-decoration: underline;
+}

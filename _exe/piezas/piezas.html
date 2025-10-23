@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piezas de Comunicación — aCERcándonos</title>
+
+  <!-- Estilos base del sitio -->
+  <link rel="stylesheet" href="/_css/general.css" />
+  <!-- Estilos de ESTA página -->
+  <link rel="stylesheet" href="/_exe/piezas/_css/piezas.css" />
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/_img/favicon.png" />
+
+  <!-- jQuery sin type="module" para poder usar $.load -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- JS global (inyecta topbar y sidebar; eventos comunes) -->
+  <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+  <!-- Top bar unificada -->
+  <div id="top-bar"></div>
+  
+
+  <div id="container">
+    <!-- Sidebar unificada -->
+    <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+    <!-- Contenido principal -->
+    <main id="main" tabindex="-1">
+      <img class="bannerGeneral" src="https://www.acercandonos.com.mx/acercandonos/banner_site_sep25.jpg" alt="">   
+      <header class="page-header">
+        <h1>Piezas de Comunicación</h1>
+        <p class="lead">Elige una categoría para ver y descargar las piezas.</p>
+      </header>
+
+      <section class="selector">
+        <label for="monthSelector" class="lbl">Selecciona una opción:</label>
+        <select id="monthSelector" class="select">
+          <option value="septiembre">Septiembre</option>
+          <option value="agosto">Agosto</option>
+          <option value="julio">Julio</option>
+          <option value="junio">Junio</option>
+          <option value="mayo">Mayo</option>
+          <option value="abril">Abril</option>
+          <option value="marzo">Marzo</option>
+          <option value="febrero">Febrero</option>
+          <option value="enero">Enero</option>
+          <option value="diciembre">Diciembre</option>
+          <option value="productos">Productos</option>
+        </select>
+      </section>
+
+      <section id="catalog" class="catalog-wrapper" aria-live="polite"></section>
+
+      <!-- <footer class="page-footer">
+        <p>
+          Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada.
+          Al entrar aceptas las <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+        </p>
+      </footer> -->
+    </main>
+  </div>
+
+  <!-- JS de ESTA página -->
+  <script type="module" src="/_exe/piezas/_js/piezas.js"></script>
+
+  <!-- Inyección de componentes compartidos (cache-busting) -->
+  <script>
+    $(function () {
+      $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+    });
+  </script>
+</body>
+</html>

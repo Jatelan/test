@@ -1,0 +1,197 @@
+@font-face {
+    font-family: 'BSBook';
+    src: url(fonts/BentonSans-Book.woff) format("woff"),
+         url(fonts/BentonSans-Book.ttf) format("opentype");
+}
+@font-face {
+    font-family: 'BSBold';
+    src: url(fonts/BentonSans-Bold.woff) format("woff"),
+         url(fonts/BentonSans-Bold.ttf) format("opentype");
+}
+body{
+    font-size: 14px;
+    font-family: 'BSbook';
+    margin: 0;
+}
+.bold{
+    font-family: 'BSBold';
+}
+.azul{
+    color:#42D3D8;
+ }
+ 
+ #dvContainer{
+ 
+ }
+ #dvCortina{
+     background-image: url('https://www.acercandonos.com.mx/topcer/_img/fondo.jpg');
+     background-size: cover;
+     width: 100%;
+     height: 100%;
+     position: fixed;
+ }
+ #dvLogo{
+     width: 40%;
+     color:#FFFFFF;
+     font-family: 'BSBook';
+     text-align: center;
+     margin:3% auto;
+     font-size: 1.9vw;
+ }
+ #dvLogo img{ width: 40%;}
+ #dvLogo p{ margin: 15px 0;}
+ #dvMenutop{
+     width: 70%;
+     margin: 0 auto;
+     display: flex;
+     align-items: center;
+ }
+ #dvMenutop .itemTC{
+   width: 25%;  
+ }
+ #dvMenutop .itemTC img{
+     width: 100%;
+     cursor: pointer;
+ }
+ #dvCategoriatop{
+     display: none;
+ }
+ #dvMenu-categoria{
+     background-image: url('https://www.acercandonos.com.mx/topcer/_img/fondo.jpg');
+     background-size: cover;
+     width: 90%;
+     padding: 40px 5% 30px 5%;
+     position: relative;
+     display: flex;
+ }
+ #dvMenu-categoria #logop{
+     position: absolute;
+     right: 5%;
+     top: 15%;
+     width: 5%;
+     cursor: pointer;
+ }
+ 
+ #barra-dir{
+     color: #5AC4C4;
+     background-color: #072146;
+     display: flex;
+     align-items: center;
+     padding: 1vw 0;
+     border-radius: 32px;
+     font-size: 1.3vw;
+ }
+ #barra-dir div{
+     width: 16.6%;
+     text-align: center;
+     cursor: pointer;
+ }
+ #barra-dir div.select{
+     color: #FFFFFF;
+     font-family: 'BSBold';
+ }
+ #barra-dir div:hover{
+     color: #FFFFFF;
+     font-family: 'BSBold';
+ }
+ #col1{
+     width: 20%;
+     text-align: center;
+ }
+ #col1 img{
+     width: 80%;
+ }
+ #col2{
+     width: 75%;
+     color: #FFFFFF;
+ }
+ #col2 p, #col2 .font-g{
+     text-align: center;
+     font-size: 1.7vw;
+     margin: 1.4vw;
+ }
+ #ganadores{
+     width: 80%;
+     margin: 30px auto;
+     display: flex;
+     flex-wrap: wrap;
+ }
+ .ganador{
+     width: 33.33%;
+     text-align: center;
+     padding: 20px 0;
+ }
+ .ganador img{
+     border-radius: 50%;
+     width: 50%;
+ }
+ .ganador img.cblue{
+     border: 4px solid #5BBEFF;
+ }
+ .ganador img.cgreen{
+     border: 4px solid #5AC4C4;
+ }
+ .ganador img.crosa{
+     border: 4px solid #F19599;
+ }
+ .ganador p{
+     margin: 2px;
+ }
+ .ganador .nombre{
+     color: #043263;
+     width: 80%;
+     margin: 10px auto 0 auto;
+ }
+ .ganador .puesto{
+     color:#5BBEFF;
+ }
+ .ganador .puesto.gerente{
+     color:#5AC4C4;
+ }
+ .ganador .puesto.embajador{
+     color:#F19599;
+ }
+ .ganador .oficina{
+     color:#1973B8;
+ }
+ select{
+     background-color: transparent;
+     color: #FFFFFF;
+     font-size: 1.4vw;
+     border: 0;
+     outline: none;
+     cursor: pointer;
+     font-family: 'BSBook';
+ }
+ select option{
+     color: #072146;
+ }
+ .alerta{
+     text-align: center;
+     margin: 20px auto;
+     width: 70%;
+     font-size: 1.5vw;
+ }
+ #dvBarra{
+     background-color: #072146;
+     padding: 0.5% 5%;
+     width: 90%;
+ }
+ #dvBarra img{
+     width: 7%;
+ }
+ #dvEsquema{
+     position: absolute;
+     text-align: center;
+     cursor: pointer;
+     font-family: 'BSBold';
+     font-size: 1.3vw;
+     top: 5%;
+     right: 5%;
+ }
+ #dvEsquema a{
+     text-decoration: none;
+     color:#FFFFFF;
+ }
+ 
+ 

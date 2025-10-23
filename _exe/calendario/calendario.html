@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calendario de Procesos Hipotecarios – aCERcándonos</title>
+
+  <link rel="icon" type="image/png" href="../../_img/favicon.png"/>
+  <link rel="stylesheet" href="../../_css/general.css"/>
+  <link rel="stylesheet" href="./_css/calendario.css"/>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../../_src/general.js" type="module"></script>
+
+  <!-- Layout 25/75 como el resto del sitio -->
+  <style>
+    @media (min-width:768px){
+      #container{display:flex;}
+      #side-bar{flex:0 0 25%;min-height:82vh;}
+      main{flex:1 1 0;min-height:82vh;padding:20px;}
+    }
+  </style>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <main>
+      <!-- ===== CONTENIDO ===== -->
+
+      <!-- Banner -->
+      <img class="bannerGeneral" src="https://www.acercandonos.com.mx/acercandonos/Banner%20procesos%20hipotecarios%20V2.png" alt="Procesos Hipotecarios">
+
+      <!-- Marquesina -->
+      <div class="marquesina">
+        <h3>          
+        </h3>
+      </div>
+
+      <!-- Intro -->
+      <section class="intro">
+        <p><strong>En este espacio podrás consultar las fechas de cierre de los Procesos Hipotecarios:</strong></p>
+        <ul>
+          <li>Apoyo Dación</li>
+          <li>Créditos Cofinavit</li>
+          <li>Daciones y Adjudicaciones</li>
+        </ul>
+        <p>Consulta el siguiente material de apoyo:</p>
+
+        <nav class="links-apoyo">
+          <a class="enlace" target="_blank" rel="noopener"
+             href="https://drive.google.com/file/d/1JZBupeBGTGYYBb2Pz8DL9moAeTQR43zE/view">
+            <img src="../../_img/download.png" alt="" width="20" height="20"> Guía para agendar fechas Hipotecarias
+          </a>
+          <a class="enlace" target="_blank" rel="noopener"
+             href="https://docs.google.com/presentation/d/1Mk2ylQ9farTumZ3S2hPcDeAx-0Ze2Q0E/edit?usp=sharing&ouid=114516978882218025291&rtpof=true&sd=true">
+            <img src="../../_img/download.png" alt="" width="20" height="20"> Cuadernillo de preguntas frecuentes
+          </a>
+          <a class="enlace" target="_blank" rel="noopener"
+             href="https://drive.google.com/file/d/1tZY8b6yj7rEGBHUJoH8frYDfjCMWW1Ar/view?usp=sharing">
+            <img src="../../_img/download.png" alt="" width="20" height="20"> Recomendaciones para proceso Cofinavit
+          </a>
+          <a class="enlace" target="_blank" rel="noopener"
+             href="https://infinity-312623.web.app/simulador">
+            <img src="../../_img/download.png" alt="" width="20" height="20"> Simulador BR y CL por excepción
+          </a>
+        </nav>
+      </section>
+
+      <!-- Calendario (responsive) -->
+      <section class="calendarios">
+        <!-- Grande (pantallas >=700px) -->
+        <div class="g-calendar-big">
+          <iframe
+            src="https://calendar.google.com/calendar/embed?src=c_rhjq0vueti2nkde56ct7i60sh0%40group.calendar.google.com&ctz=America%2FMexico_City"
+            frameborder="0" scrolling="no"></iframe>
+        </div>
+
+        <!-- Agenda/pequeño (pantallas <700px) -->
+        <div class="g-calendar-little">
+          <iframe
+            src="https://calendar.google.com/calendar/embed?src=c_rhjq0vueti2nkde56ct7i60sh0%40group.calendar.google.com&ctz=America%2FMexico_City"
+            frameborder="0" scrolling="no"></iframe>
+        </div>
+      </section>
+
+      <div class="footer">
+        <br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio.
+        Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="legal.html">condiciones de uso</a> del mismo. <br><br>
+      </div>
+
+      <!-- ===== FIN CONTENIDO ===== -->
+    </main>
+  </div>
+
+  <script>
+    // Inyecta cabecera y menú lateral
+    $(function(){
+      $("#top-bar").load("../../_components/topbar.html");
+      $("#side-bar").load("../../_components/sidebar.html");
+    });
+  </script>
+</body>
+</html>

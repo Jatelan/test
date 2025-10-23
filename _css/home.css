@@ -1,0 +1,233 @@
+body{
+  margin: 0;
+  background: linear-gradient(to right, #001391, #060E46);background-repeat: no-repeat;background-attachment: fixed;
+}
+@media only screen and (min-width:320px) and (max-width:767px){
+  #container{
+    width: 100%;
+    padding-top: 9vh; /* Altura ajustada al nuevo top bar */
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  #logo_bar2{
+    width: 100%;
+    text-align: center;
+    margin: 5% 0;
+  }
+  #logo_bar2 img{
+    width: 35%;
+  }
+
+  #side-bar{
+    width: 100%;
+    background-color: #001391;
+    padding: 5vh 0;
+    min-height: 82vh;
+    color: #FFFFFF;
+    font-size: 3vw;
+    font-family: 'BSBold';
+    position: absolute;
+    top: 9vh;           /* coincide con el top bar */
+    z-index: 999;       /* sobre el contenido, debajo del top bar */
+  }
+
+  #side-bar div{
+    display: flex;
+    align-items: center;
+  }
+  #side-bar div.menuop{
+    border-bottom: 1px solid #5BBEFF;
+    width: 80%;
+    margin: 0 auto;
+    cursor: pointer;
+    padding: 0.4vh 0;
+  }
+  #side-bar div.menuop:hover{
+    color:#5BBEFF;
+  }
+  #side-bar div img{
+    width: 12%;
+    vertical-align: middle;
+    margin-right: 5px;
+    margin-left: 15%;
+  }
+
+  #central{
+    width: 100%;
+    align-content: center;
+    margin-top: 2vh;
+    padding: 0 4%;
+    box-sizing: border-box;
+  }
+
+  #box-slide{
+    width: 90%;
+    margin: 5% auto;
+    position: relative;
+    height: 16.2vh;
+  }
+
+  .slide{
+    position: absolute;
+    z-index: -1;
+    display: none;
+  }
+  .slide.active{
+    display:block;
+    position: absolute;
+    z-index: 2;
+  }
+  #box-slide .slide img{
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px #00000040;
+    border-radius: 30px;
+  }
+
+  #nav{
+    position: absolute;
+    z-index: 3;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    bottom: 4%;
+    left: 50%;
+    transform: translate(-50%);
+  }
+  #nav .nav-circ{
+    width: 2vw;
+    height: 2vw;
+    border-radius: 2vw;
+    background-color: #FFFFFF;
+    margin: 1vw;
+    cursor: pointer;
+  }
+  #nav .nav-circ.active{
+    background-color: #004481;
+  }
+
+  #menu-sec{
+    width: 90%;
+    margin: 0 auto;
+  }
+  #menu-sec div{
+    width: 50%;
+    float: left;
+    text-align: center;
+    padding-bottom: 5%;
+  }
+  #menu-sec div img{
+    width: 90%;
+    cursor: pointer;
+  }
+}
+
+@media only screen and (min-width: 768px){
+  #container{
+    width: 100%;
+    padding-top: 8vh;
+    display: flex;
+  }
+  #logo_bar2{
+  display: none; 
+  }
+  #side-bar{
+    width: 25%;
+    background-color: #001391;
+    border-radius: 0px 30px 30px 0px;
+    padding: 5vh 0;
+    min-height: 82vh;
+    color: #FFFFFF;
+    font-size: 0.95vw;
+    font-family: 'BSBold';
+  }
+  #side-bar div{
+    display: flex;
+    align-items: center;
+  }
+  #side-bar div.menuop{
+    border-bottom: 1px solid #5BBEFF;
+    width: 80%;
+    margin: 0 auto;
+    cursor: pointer;
+    padding: 0.4vh 0;
+  }
+  #side-bar div.menuop:hover{
+    color:#5BBEFF;
+  }
+  #side-bar div img{
+    width: 15%;
+    vertical-align: middle;
+    margin-right: 5px;
+  }
+  #central{
+    width: 75%;
+    align-content: center;
+    min-height: 82vh;
+  }
+  #box-slide{
+    width: 94%;
+    margin: 1% auto;
+    position: relative;
+    height: 20vw;
+   
+  }
+  #slide1{
+    display: block;
+  }
+  .slide{
+    position: absolute;
+    z-index: 1;
+    display: none;
+  }
+  .slide.active{
+    position: absolute;
+    z-index: 2;
+  }
+  #box-slide .slide img{
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px #00000040;
+    border-radius: 30px;
+  }
+  #nav{
+    position: absolute;
+    z-index: 3;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    bottom: 1%;
+    left: 50%;
+    transform: translate(-50%);
+  }
+  #nav .nav-circ{
+    width: 1vw;
+    height: 1vw;
+    border-radius: 1vw;
+    background-color: #FFFFFF;
+    margin: 1vw;
+    cursor: pointer;
+  }
+  #nav .nav-circ.active{
+    background-color: #004481;
+  }
+  #menu-sec{
+    padding-top: 2%;
+    width: 94%;
+    margin: 0 auto;
+  }
+  #menu-sec div{
+    width: 33.3%;
+    float: left;
+    text-align: center;
+    padding-bottom: 3%;
+  }
+  #menu-sec div img{
+    width: 90%;
+    cursor: pointer;
+  }
+}
+

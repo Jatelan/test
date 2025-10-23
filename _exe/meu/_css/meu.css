@@ -1,0 +1,493 @@
+body{
+    font-size: 14px;
+    font-family: 'BSbook';
+    margin: 0;
+}
+.bold{
+    font-family: 'BSBold';
+}
+#container{
+    width: 100%;
+    padding-top: 5vh;
+}
+#dvMeu{
+    width: 80%;
+    margin: 5vw auto;
+    color: #001391;
+}
+#dvBienvenidos{
+    width: 100%;
+    position: relative;
+}
+#dvBienvenidos #Imgbanner{
+    width: 100%;
+}
+.play{
+    position: absolute;
+    width: 5%;
+    cursor: pointer;
+    right: 2%;
+    top: 30%;
+}
+#dvParrafo{
+    margin: 0 auto;
+    width: 70%;
+    text-align: center;
+}
+
+#dvPilares{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin: 3vw 0;
+}
+#dvPilares div{
+    border-radius: 10px;
+    width: 30%;
+    text-align: center;
+    padding: 1.6vw 0;
+    cursor: pointer;
+}
+#dvPilares div img{
+    width: 10%;
+    vertical-align: middle;
+    margin-right: 5%;
+}
+#dvPilares div.naranja{
+    background-color: #FFB56B;
+    margin-right: 5%;
+}
+#dvPilares div.lila{
+    background-color: #9694FF;
+    margin-right: 5%;
+}
+#dvPilares div.verde{
+    background-color: #88E783;
+}
+#dvFila{
+    display: flex;
+    align-items: center;
+}
+#dvCol1{
+    width: 70%;
+    font-family: 'BSBold';
+    display: -webkit-inline-box;
+    align-items: center;
+    margin: 3vw 0;
+}
+#dvCol1 div{
+    width: 30%;
+    text-align: center;
+}
+.circulo{
+    margin: 0 auto;
+    cursor: pointer;
+    width: 5vw;
+    height: 5vw;
+    border-radius: 50%;
+    background-color: #85C8FF;
+    text-align: center;
+}
+.circulo img{
+    width: 100%;
+}
+#dvCol2{
+    width: 30%;
+    border-radius: 20px;
+    background: linear-gradient(to top, #001391, #85C8FF);
+    text-align: center;
+    padding: 1.5vw 0;
+    cursor: pointer;
+}
+#dvCol2 #cora{
+    width: 20%;
+    animation: heartbeat 1s infinite;
+}
+@keyframes heartbeat {
+    0%, 100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+}
+#dvCol2 #letras{ width: 70%;}
+#dvProtocolos{
+    width: 80%;
+    margin: 5vw auto;
+    color: #001391;
+}
+#dvHprotocolo{
+    width: 60%;
+    color: #FFFFFF;
+    background: linear-gradient(to left, #001391, #85C8FF);
+    font-size: 2vw;
+    font-family: 'BSBold';
+    padding: 2vw 0 2vw 40%;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+#dvHprotocolo .icono{
+    cursor: pointer;
+    width: 5vw;
+    height: 5vw;
+    border-radius: 50%;
+    background-color: #85C8FF;
+    text-align: center;
+    margin-right: 2vw;
+}
+#dvHprotocolo .icono img{
+    width: 100%;
+}
+#dvMenuProtocolo{
+    width: 85%;
+    margin: 5vw auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4vw 3vw;
+}
+#dvMenuProtocolo div{
+    background-color: #85C8FF;
+    font-family: 'BSBold';
+    border-radius: 20px;
+    text-align: center;
+    font-size: 1.8vw;
+    width: 90%;
+    padding: 2vw 5%;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#dvMenuProtocolo span{
+    font-size: 1.1vw;
+}
+#dvChumana{
+    width: 80%;
+    margin: 5vw auto;
+    color: #001391;
+}
+#dvHhumana{
+    background: linear-gradient(to left, #001391, #85C8FF);
+    border-radius: 20px;
+    width: 100%;
+    text-align: center;
+    padding: 3vw 0;
+    position: relative;
+}
+#dvHhumana #mch{
+    width: 70%;
+}
+#dvHhumana .play{
+    top:10%
+}
+#dvMenuMDH{
+    width: 85%;
+    margin: 4vw auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4vw 3vw;
+}
+#dvMenuMDH div{
+    font-family: 'BSBold';
+    border-radius: 20px;
+    text-align: center;
+    font-size: 1.8vw;
+    width: 90%;
+    padding: 2vw 5%;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#dvMenuMDH .amarillo{
+    background-color: #FFE761;
+}
+#dvMenuMDH .verde{
+    background-color: #88E783;
+}
+#dvMenuMDH .agua{
+    background-color: #42D3D8;
+}
+#dvMenuMDH .lila{
+    background-color: #9694FF;
+}
+#dvMenuMDH .azul{
+    background-color: #85C8FF;
+}
+#dvMenuMDH .naranja{
+    background-color: #FFB56B;
+}
+#dvHParrafo{
+    margin: 5vh auto 3vh auto;
+    font-size: 1.5vw;
+    width: 70%;
+    text-align: center;
+}
+#dvPrincipios{
+    width: 80%;
+    margin: 5vw auto;
+    color: #001391;
+    
+}
+#dvHPrincipios{
+    background-color: #FFE761;
+    border-radius: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+#dvHPrincipios-col1{
+    font-size: 1.3vw;
+    width: 40%;
+    background: linear-gradient(to left, #001391, #85C8FF);
+    color: #FFFFFF;
+    border-radius: 20px;
+    padding: 2vw 5%;
+    font-family: 'BSBold';
+    display: flex;
+    align-items: center;
+}
+#dvHPrincipios-col2{
+    font-size: 1.3vw;
+    width: 45%;
+    padding: 0 2% 0 3%;
+}
+#dvHPrincipios-col1 .icono{
+    cursor: pointer;
+    width: 5vw;
+    height: 5vw;
+    border-radius: 50%;
+    background-color: #FFE761;
+    text-align: center;
+    margin-right: 2vw;
+}
+#dvHPrincipios-col1 .icono img{
+    width: 100%;
+}
+#cont-principios{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2vw;
+    width: 80%;
+    margin: 4vw auto;
+}
+#cont-principios .pboton{
+    width: 11vw;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+#cont-principios .pboton img{
+    width: 9vw;
+    height: 9vw;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+#cont-principios .pboton:hover img{
+    transform:scale(1.2);
+}
+#cont-principios .ptexto{
+    height: 5vw;
+    font-size: 1.3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'BSBold';
+}
+#dvPParrafo{
+    font-size: 1.3vw;
+    margin: 3vw auto 0 auto;
+    width: 70%;
+    text-align: center;
+}
+.tamarillo{
+    color: #FFE761;
+}
+.tverde{
+    color: #88E783;
+}
+.tagua{
+    color: #42D3D8;
+}
+.tlila{
+    color: #9694FF;
+}
+.tazul{
+    color: #85C8FF;
+}
+.tnaranja{
+    color: #FFB56B;
+}
+
+
+
+/* MODAL */
+.modal{
+    width: 80%;
+    position: absolute;
+    z-index: 1000;
+    top: 10vw;
+    left: 10%;
+    display: none;
+}
+.modal .mdlBody{
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    color: #002E65;
+    font-size: 3.8vw;
+    padding: 5vw 0;
+}
+.modal .close{
+    color: #FFFFFF;
+    cursor: pointer;
+    margin: 0 auto;
+    font-family: 'BSBold';
+    text-align: center;
+    padding: 3vw;
+}
+#modal-backdrop{
+    position: fixed;
+    top: 0; right: 0; bottom: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 80%;
+    z-index: 999;  
+    display: none;
+}
+
+/* FIN MODAL */
+#bdy-principios{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.3vw;
+}
+#Mdlcol1{
+    width: 40%;
+    text-align: center;
+    font-family: 'BSBold';
+    font-size: 1.5vw;
+}
+#Mdlcol1 img{
+    width: 35%;
+}
+#Mdlcol2{
+    width: 50%;
+    padding: 2vw 5%;
+    background-color: #001391;
+    color: #FFFFFF;
+    border-radius: 20px;
+    font-size: 1.5vw;
+}
+#Mdlcol2 .bold{
+    color: #85C8FF;
+}
+
+.audio-bar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 90%;
+    margin: 0 auto;
+}
+.play-btn{
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+.play-btn img{
+    width: 1.2vw;
+}
+.progress-container{
+    flex: 1;
+    height: 6px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+.progress{
+    background-color: #FFB56B;
+    height: 100%;
+    width: 0%;
+}
+.volume-icon{
+    font-size: 16px;
+}
+.volume-icon img{
+    width: 1.6vw;
+}
+
+#bdy-calidadh{
+    width: 80%;
+    margin: 0 auto;
+    color: #001391;
+    font-size: 1.3vw;
+}
+#title-calidad{
+    color: #001391;
+
+    width: 40%;
+    margin: 0 auto;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+    font-size: 1.5vw;
+    font-family: 'BSBold';
+    padding: 1.5vw 0;
+}
+#Rvideo{
+    position: absolute;
+    cursor: pointer;
+    top: 1vw;
+    right: 1.5vw;
+    width: 4%;
+}
+#Rvideo img{
+    width: 100%;
+    cursor: pointer;
+}
+.calidadh-title{
+    font-family: 'BSBold';
+}
+.col2{
+    width: 100%;
+    display: flex;
+    align-items: center; 
+}
+.col2.bottom{
+    border-bottom: 1px solid #85C8FF;
+}
+.col2 img.t1{
+    width: 20%;
+}
+.col2 img.t2{
+    width: 15%;
+}
+
+.flecha{
+    position: absolute;
+    width: 2%;
+    top: 15%;
+    left: 3%;
+    cursor: pointer;
+}
+#back{
+    width: 5vw;
+    position: absolute;
+    cursor: pointer;
+    top: 16%;
+    left: 3%;
+    display: none;
+}

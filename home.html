@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aCERcándonos</title>
+  <link rel="icon" type="image/jpg" href="_img/favicon.jpg"/>
+  <link rel="stylesheet" type="text/css" href="_css/general.css">
+  <link rel="stylesheet" type="text/css" href="_css/home.css">
+  <script src="_src/code.jquery.com_jquery-3.7.0.min.js"></script>
+  <script src="_src/general.js" type="module"></script>
+  <script src="_src/home.js" type="module"></script>
+</head>
+<body>
+<div id="top-bar" role="banner"></div>
+   <div id="container">
+    <div id="side-bar"></div>
+
+    <div id="central">
+           
+      <div id="box-slide" data-actual="1">
+        <div class="slide active" id="slide1">
+          <img src="_img/slides/slide1.png" alt="slide1">
+        </div>
+        <div class="slide" id="slide2">
+          <img src="_img/slides/slide2.png" alt="slide2">
+        </div>
+        <div class="slide" id="slide3">
+          <img src="_img/slides/slide3.png" alt="slide3">
+        </div>
+        <div id="nav">
+          <div id="nav1" class="nav-circ active" data-mostrar="1"></div>
+          <div id="nav2" class="nav-circ" data-mostrar="2"></div>
+          <div id="nav3" class="nav-circ" data-mostrar="3"></div>
+        </div>
+      </div>
+      <div id="menu-sec">
+        <div class="link" data-site="topcer/topcer.html"><img src="_img/topcer.png" alt=""></div>
+        <div class="link" data-site="meu/meu.html"><img src="_img/modeloexpu.png" alt=""></div>
+        <div class="link" data-site="https://behavioralmaps.web.app/index.html"><img src="_img/bemaps.png" alt=""></div>
+        <div class="link" data-site="piezas/piezas.html"><img src="_img/postalesci.png" alt=""></div>
+        <div class="link" data-site="https://drive.google.com/drive/folders/10-674afiZ6PF7bkGYA3lAwFrp6ZQiWIx"><img src="_img/avisosvisita.png" alt=""></div>
+        <div class="link" data-site="folios/folios.html"><img src="_img/folios.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    $(function() {
+      $("#side-bar").load("_components/sidebar.html");
+    });
+  </script>
+</body>
+</html>

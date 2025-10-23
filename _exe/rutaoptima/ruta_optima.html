@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ruta Óptima – aCERcándonos a la Red</title>
+
+  <link rel="icon" type="image/png" href="../../_img/favicon.png"/>
+  <link rel="stylesheet" href="../../_css/general.css"/>
+  <link rel="stylesheet" href="./_css/ruta_optima.css"/>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../../_src/general.js" type="module"></script>
+
+  <!-- Layout 25/75 igual al resto del sitio -->
+  <style>
+    @media (min-width:768px){
+      #container{display:flex;}
+      #side-bar{flex:0 0 25%;min-height:82vh;}
+      main{flex:1 1 0;min-height:82vh;padding:20px;}
+    }
+  </style>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <main>
+      <!-- ===== CONTENIDO ===== -->
+
+      <!-- Banner -->
+      <img class="bannerGeneral"
+           src="https://cdn.pixabay.com/photo/2013/11/15/13/57/road-210913_1280.jpg"
+           alt="Ruta Óptima">
+
+      <!-- Marquesina -->
+      <!-- <div class="marquesina">
+        <h3>          
+        </h3>
+      </div> -->
+
+      <!-- Encabezado -->
+      <header class="hero">
+        <h1>Ruta Óptima</h1>
+        <p>Accesos rápidos a manuales y formularios de apoyo.</p>
+      </header>
+
+      <!-- Tarjetas -->
+      <section class="card-container">
+
+        <!-- Manual -->
+        <article class="card-ruta">
+          <div class="card-icon" aria-hidden="true">📘</div>
+          <h2>Manual de Uso</h2>
+          <p>Consulta la guía para dominar la herramienta.</p>
+          <a class="btn" href="https://drive.google.com/file/d/1zgZtgIUhFM_tSVy2x3eGJAj1HsbshBh7/preview"
+             target="_blank" rel="noopener">Ver Manual</a>
+        </article>
+
+        <!-- Formulario -->
+        <article class="card-ruta">
+          <div class="card-icon" aria-hidden="true">📝</div>
+          <h2>Formulario</h2>
+          <p>¿Tienes dudas o comentarios? Envíanos tu mensaje.</p>
+          <a class="btn" href="https://forms.gle/MsWbjgxQSV2yVqAf7"
+             target="_blank" rel="noopener">Abrir Formulario</a>
+        </article>
+
+      </section>
+
+      <!-- Botón Hoja de Cálculo -->
+      <button id="btn-hoja" class="btn-hoja">
+        Abrir Hoja
+      </button>
+
+      <div class="footer">
+        <br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio.
+        Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="legal.html">condiciones de uso</a> del mismo. <br><br>
+      </div>
+
+      <!-- ===== FIN CONTENIDO ===== -->
+    </main>
+  </div>
+
+  <script>
+    // Inyecta cabecera y menú lateral
+    $(function(){
+      $("#top-bar").load("../../_components/topbar.html");
+      $("#side-bar").load("../../_components/sidebar.html");
+    });
+
+    // Abrir hoja de cálculo
+    document.getElementById("btn-hoja").addEventListener("click", () => {
+      window.open(
+        "https://docs.google.com/spreadsheets/d/1ybBb2cVdQYDDkBTE-8x2iUHG3pmuAlY-zufk6GQBraA/edit?gid=2120402165#gid=2120402165",
+        "_blank",
+        "noopener"
+      );
+    });
+  </script>
+</body>
+</html>

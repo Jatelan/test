@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>aCERcándonos – CER al Día</title>
+
+  <link rel="icon" type="image/jpg" href="/_img/favicon.jpg"/>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="/_css/general.css"/>
+
+  <!-- Estilos propios de esta página -->
+  <link rel="stylesheet" href="/_exe/ceraldia/_css/ceraldia.css"/>
+
+  <!-- jQuery para cargar el sidebar -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- JS global (topbar/sidebar) -->
+  <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <main>
+      <!-- ======= CONTENIDO DE LA PÁGINA ======= -->
+      <img class="bannerGeneral" src="https://www.acercandonos.com.mx/acercandonos/banner_ceraldia.jpg" alt="CER al Día">
+
+      <div class="marquesina">
+        <h3>En caso de no visualizar el material, por favor da
+          <a class="letrablanca" href="https://intranet.bbva.com" target="_blank">clic aquí</a>
+        </h3>
+      </div>
+
+      <section class="contenedorRevista">
+        <div class="revistaActual">
+          <iframe class="sizeRevista"
+                  src="https://drive.google.com/file/d/15fJ1qmxrjjAPmJQcC-7qDwaqAQHmxT3o/preview"
+                  allow="autoplay"></iframe>
+        </div>
+
+        <div class="panelRevista">
+          <!-- Cada flip-container = 1 edición -->
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 144</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1qvJZX3LyxZD7_j1Xj83PUVPbqQLIsHM5/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 143</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/11dkXC5_grN8dFW5Do2fokx8DEO0r_oWB/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 142</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/15FFtwFZVOAMMvoo50kEbHlosUZd8oPqv/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 141</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1GIq7UsIlJ7Qh-fL0MaEFIGmKFHIulYVo/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 140</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/12JqsGBY7MyS8F6_2-7thflbBSwDcHlyT/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 139</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1hUxIuDyT3_DWaykYBlJJTyoNBSe-7o5B/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 138</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/163R1Vblt2jIzHV22gXwck43Ysx7k1Nu-/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad">
+                <span class="leyenda-edicion">Edición 137</span>
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1inpta-RQTMu32ZwxfNVfz60bqp-hSNGI/preview" target="_blank">Ver Edición</a>
+              </div>
+            </div>
+          </div>
+                  
+
+
+          <!-- ... deja aquí el resto de ediciones que ya tenías ... -->
+
+        </div>
+      </section>
+
+      <div class="footer">
+        <br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio.
+        Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="/legal.html">condiciones de uso</a> del mismo. <br><br>
+      </div>
+
+      <!-- ======= FIN CONTENIDO ======= -->
+    </main>
+  </div>
+
+  <script>
+    // Carga del aside unificado
+    $(function(){
+      $("#side-bar").load("/_components/sidebar.html");
+    });
+  </script>
+</body>
+</html>

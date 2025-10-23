@@ -1,0 +1,402 @@
+/* /_exe/aprendamos/_css/aprendamos.css - CÓDIGO FINAL CORREGIDO */
+
+body{
+ font-size: 14px;
+ font-family: 'BSBook', sans-serif;
+ margin: 0;
+}
+
+#container{
+ width: 100%;
+ padding-top: 8vh;
+}
+
+/* Variables de color y tamaños */
+:root {
+ --azul-oscuro: #002395;
+ --azul-medio: #0033a0;
+ --azul-claro: #e0f2ff;
+ --azul-modulo: #f0f8ff;
+ --texto-azul: #002395;
+ --texto-gris: #5a6a7b;
+ --aqua-hover: #8BE1E9;
+ --radio-card: 20px;
+ --altura-miniatura: 170px;
+}
+
+/* Forzar misma fuente y (opcional) mismo fondo que home */
+body{
+ font-family: 'BSBook', sans-serif !important;
+}
+
+header {
+ background-color: var(--azul-oscuro);
+ color: white;
+ padding: 12px 25px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.header-logo {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+ font-weight: 600;
+ font-size: 1.1em;
+}
+
+.header-usuario {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+}
+
+.header-usuario img {
+ width: 40px;
+ height: 40px;
+ border-radius: 50%;
+ border: 2px solid white;
+}
+
+/* 🛑 REGLA GLOBAL: ANULAMOS EL PADDING de 25px para controlarlo en la media query */
+main { padding: 0 !important; }
+
+/* === Banner Aprendamos === */
+.banner-aprendamos {
+ background-color: #85C8FF;
+ border-radius: 30px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 40px;
+ position: relative;
+ margin: 40px auto 30px;
+ max-width: 1000px; /* Reducido a 950px en desktop */
+ flex-wrap: wrap;
+ 
+}
+
+.banner-contenido {
+ display: flex;
+ align-items: center;
+ gap: 40px;
+ max-width: 1200px;
+ width: 100%;
+ flex-wrap: wrap;
+ justify-content: center;
+}
+
+.titulo { width: 25%; min-width: 200px; }
+.titulo img { width: 150%; height: auto; }
+
+.libros { width: 20%; max-width: 200px; transform: translateY(10%); }
+.libros img { width: 100%; height: auto; }
+
+.descripcion {
+ width: 40%;
+ color: #00336e;
+ font-weight: bold;
+ line-height: 1.1;
+ font-size: 1.22em;
+ min-width: 280px;
+}
+.descripcion .resaltado { color: white; }
+
+.esfera { position: absolute; z-index: 2; }
+.esfera1 { top: 10%; left: 5%; width: 25px; height: 25px; }
+.esfera2 { top: 72%; left: 26%; width: 50px; height: 50px; }
+.esfera3 { top: -10%; left: 48%; width: 35px; height: 35px; }
+
+/* === Categorías === */
+.categorias-container {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 20px;
+ margin: 40px auto 30px;
+ max-width: 1000px; /* Reducido a 950px en desktop */
+}
+
+.categoria {
+ background-color: var(--azul-medio);
+ color: white;
+ border-radius: var(--radio-card);
+ padding: 20px;
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ gap: 20px;
+ font-weight: 600;
+ cursor: pointer;
+ transition: transform 0.2s ease, box-shadow 0.2s ease;
+ text-align: center;
+ border: 2px solid transparent;
+}
+
+/* Restaura la apariencia del texto y centra el contenido */
+.categoria a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  height: 100%;
+  width: 100%;
+}
+
+/* Restaura el color blanco del texto y añade el espacio */
+.categoria a span {
+  color: white;
+  margin-left: 20px;
+}
+.categoria img {
+ width: 48px;
+ transform: scale(1.4);
+ image-rendering: -webkit-optimize-contrast;
+}
+
+.categoria.active,
+.categoria:hover {
+ background-color: white;
+ color: var(--azul-medio);
+ border: 2px solid var(--azul-medio);
+ transform: translateY(-0.4px);
+ box-shadow: 0 8px 15px rgba(0, 51, 160, 0.2);
+}
+
+/* === Otros Contenidos === */
+.seccion-contenidos h2 {
+ text-align: center;
+ font-size: 2em;
+ color: var(--texto-azul);
+ margin-bottom: 30px;
+}
+
+.grid-contenidos {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: 25px;
+ margin: 40px auto 50px;
+ max-width: 1000px; /* Reducido a 950px en desktop */
+}
+
+.modulo-contenido {
+ background-color: #F7F8F8;
+ border-radius: var(--radio-card);
+ overflow: hidden;
+ box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+ text-align: center;
+ transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.modulo-contenido:hover {
+ background-color: var(--aqua-hover);
+ transform: translateY(-0.4px);
+ box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+ cursor: pointer;
+}
+
+.modulo-enlace {
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+
+.modulo-enlace h3 {
+  text-decoration: none;
+  color: #333;
+}
+
+.modulo-enlace p {
+  text-decoration: none;
+  color: #666;
+}
+
+.miniatura-imagen {
+ width: 90%;
+ height: 160px;
+ margin: 5%;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ position: relative;
+ border-radius: var(--radio-card);
+ box-sizing: border-box;
+}
+
+.icono-centrado {
+ height: 48px;
+ padding: 8px;
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ transition: transform 0.3s ease;
+}
+.modulo-contenido:hover .icono-centrado {
+ transform: translate(-50%, -50%) scale(1.1);
+}
+
+.modulo-info {
+ padding: 25px 20px;
+ text-align: center;
+}
+.modulo-info h3 {
+ margin: 0 0 10px;
+ font-size: 1.1em;
+ color: var(--texto-azul);
+}
+.modulo-info p {
+ margin: 0;
+ font-size: 0.9em;
+ color: var(--texto-gris);
+ line-height: 1.4;
+}
+
+.icono-pdf {
+ width: 14px;
+ height: 14px;
+ vertical-align: middle;
+ margin-left: 4px;
+}
+
+/* === Responsive Mobile === */
+@media (max-width: 767px) {
+  /* (Mantenemos toda la lógica móvil que funciona) */
+  #container { display: block; padding-top: 0; }
+  #side-bar { display: none; }
+  main { padding: 15px; min-height: auto; }
+  
+    /* Banner móvil */
+  .banner-aprendamos {
+    margin: 20px auto; border-radius: 20px; padding: 20px 10px; height: auto; overflow: hidden;
+  }
+  .banner-contenido {
+    flex-direction: column; align-items: center; text-align: center; gap: 15px; padding: 10px;
+  }
+  .titulo { width: 90%; min-width: unset; order: 1; }
+  .titulo img { width: 100%; height: auto; max-width: 250px; }
+  .libros { display: block; width: 40%; max-width: 150px; transform: translateY(0); order: 2; }
+  .descripcion { width: 90%; font-size: 0.95em; min-width: unset; order: 3; }
+  .esfera { display: block; position: absolute; opacity: 0.7; }
+  .esfera1 { top: 5%; left: 5%; width: 20px; height: 20px; }
+  .esfera2 { top: 80%; right: 10%; left: unset; width: 40px; height: 40px; }
+  .esfera3 { top: 15%; right: 15%; left: unset; width: 30px; height: 30px; }
+
+  /* Categorías móvil */
+  .categorias-container {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px; margin: 30px auto;
+  }
+  .categoria { padding: 15px; }
+  .categoria a { flex-direction: column; gap: 5px; }
+  .categoria a span { margin-left: 0; margin-top: 5px; font-size: 0.9em; }
+  .categoria img { width: 40px; transform: scale(1); }
+
+  /* Contenidos móvil */
+  .seccion-contenidos h2 { font-size: 1.5em; margin-bottom: 20px; }
+  .grid-contenidos { grid-template-columns: 1fr; gap: 20px; margin: 20px auto 40px; }
+  .modulo-contenido { display: flex; text-align: left; flex-direction: row; align-items: center; }
+  .miniatura-imagen { width: 35%; height: 100px; margin: 10px; flex-shrink: 0; }
+  .icono-centrado { height: 32px; }
+  .modulo-info { padding: 10px; width: 65%; }
+  .modulo-info h3 { font-size: 1em; margin-top: 0; margin-bottom: 5px; }
+  .modulo-info p { font-size: 0.8em; line-height: 1.3; }
+
+    /* Ajustes extra pequeños (max-width: 480px) */
+    @media (max-width: 480px) {
+        .modulo-contenido { flex-direction: column; text-align: center; }
+        .miniatura-imagen { width: 90%; height: 120px; margin: 10px auto 0; }
+        .modulo-info { width: 100%; padding: 10px 15px 15px; text-align: center; }
+    }
+}
+
+/* Desktop: Ajuste para el margen derecho y centrado */
+@media (min-width: 768px){
+  /* 1. LAYOUT PRINCIPAL */
+  #container { display: flex; }
+
+  #side-bar{
+    flex: 0 0 25%;
+    min-height: 82vh;
+    display: block;
+  }
+ 
+  main{
+    /* 🛑 SOLUCIÓN CLAVE: Eliminamos la flexibilidad y forzamos el centrado cuando el menú está abierto */
+    flex: none; /* Anulamos flex: 1 1 0; */
+    min-height: 82vh;
+    box-sizing: border-box;
+    
+    /* Calculamos el ancho de MAIN. 100% - 25% (sidebar) = 75% del viewport */
+    width: 75%;
+        margin-left: 0; /* Aseguramos que esté pegado al sidebar */
+        margin-right: 0;
+        
+        /* Damos un margen IZQUIERDO de 25px para que se separe del sidebar,
+           y un margen DERECHO de 40px para que se vea simétrico con el centrado interno */
+        padding: 25px 40px 25px 25px; 
+  }
+
+  /* 2. FORZAR CENTRADO EN EL CONTENIDO INTERNO */
+  .banner-aprendamos,
+  .categorias-container,
+  .seccion-contenidos {
+    /* Reducimos el max-width para garantizar que se respete el padding de 'main' */
+    max-width: 950px; 
+   
+    /* Centra el bloque de 950px en el espacio disponible de 'main' */
+    margin-left: auto;
+    margin-right: auto;
+   
+    /* Reset de padding para que no sume al width */
+    padding-left: 0;
+    padding-right: 0;
+    box-sizing: border-box;
+  }
+
+  /* 3. CASO ESPECIAL: MENÚ COLAPSADO */
+    /* Anulamos la regla .menu-collapsed #central de general.css que usa width: 75%!important y margin: 0 auto */
+    /* Al usar .menu-collapsed main, tenemos mayor especificidad que .menu-collapsed #central (si main fuera #central) 
+       y forzamos un ancho del 100% de la pantalla, centrado con margen simétrico. */
+  .menu-collapsed main {
+    width: 100% !important; /* El ancho forzado de general.css aquí se anula */
+        margin-left: auto !important;
+        margin-right: auto !important;
+        
+        /* Damos padding simétrico (40px) para que el contenido de 950px se centre perfectamente en la pantalla completa */
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+  }
+    
+    /* 4. RESTAURACIÓN DE ESTILOS ESPECÍFICOS DE CONTENIDO */
+    .banner-aprendamos {
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        height: auto;
+        margin-top: 15px; 
+        margin-bottom: 30px;
+        max-width: 950px; 
+    }
+
+    .categorias-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        max-width: 950px;
+    }
+
+    .grid-contenidos {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+        margin-top: 40px;
+        margin-bottom: 50px;
+        max-width: 950px;
+    }
+
+    /* Restauración de sub-elementos para desktop */
+    .categoria a { flex-direction: row; gap: 20px; }
+    .categoria a span { margin-left: 20px; margin-top: 0; }
+    .categoria img { transform: scale(1.4); }
+}

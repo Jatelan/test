@@ -1,0 +1,343 @@
+/* ============================================= */
+/* ARCHIVO DE ESTILOS GENERALES (GLOBAL.CSS)    */
+/* ============================================= */
+
+/* --- FUENTES --- */
+@font-face {
+  font-family: 'BSBook';
+  src: url(fonts/BentonSans-Book.woff) format("woff"),
+       url(fonts/BentonSans-Book.ttf) format("opentype");
+}
+@font-face {
+  font-family: 'BSBold';
+  src: url(fonts/BentonSans-Bold.woff) format("woff"),
+       url(fonts/BentonSans-Bold.ttf) format("opentype");
+}
+
+/* --- ESTILOS BASE Y MAQUETACIÓN PRINCIPAL --- */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'BSBook', sans-serif;
+  background-color: #f4f7fc;
+  overflow-x: hidden;
+}
+
+#container {
+  display: flex;
+  padding-top: 8vh; /* altura del top bar en desktop */
+}
+
+main, #central {
+  flex-grow: 1;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ============================================= */
+/* MENÚ LATERAL (SIDEBAR) & BOTÓN HAMBURGUESA   */
+/* ============================================= */
+
+/* Estilos de las líneas del botón hamburguesa */
+#boton-hamburguesa .line {
+ width: 30px;
+ height: 4px;
+ background-color: #fff; /* <-- El color de las líneas */
+ margin: 3px 0;
+ display: block;
+/* ... */
+}
+/* Sidebar base */
+#side-bar {
+  background-color: #001391;
+  color: #FFFFFF;
+  font-family: 'BSBold';
+  box-sizing: border-box;
+  padding: 5vh 0;
+  border-radius: 0 30px 30px 0;
+  z-index: 1000;
+  min-height: 82vh;
+  margin: 0 !important;
+}
+
+/* Enlaces del menú lateral */
+#side-bar a.menuop,
+#side-bar a.menuop:visited {
+  color: #fff !important;
+  text-decoration: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start;
+  width: 80% !important;
+  margin: 0 auto !important;
+  padding: 0.4vh 0 !important;
+  border-bottom: 1px solid #5BBEFF !important;
+  line-height: 1.1;
+  cursor: pointer;
+}
+#side-bar a.menuop:hover { color: #5BBEFF !important; }
+#side-bar a.menuop img {
+  display: block;
+  vertical-align: middle;
+}
+
+/* ============================================= */
+/* ESCRITORIO (>=768px)                         */
+/* ============================================= */
+@media only screen and (min-width: 768px){
+  /* --- TOP BAR --- */
+  #top-bar {
+    background-color: #001391;
+    color: #FFFFFF;
+    position: fixed;
+    font-family: 'BSBold';
+    width: 100%;
+    padding-left: 2%;
+    padding-right: 2%;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    z-index: 1001;
+    box-sizing: border-box;
+  }
+  #top-bar #logo_bar { width: 18%; cursor: pointer; }
+  #top-bar #logo_bar img { width: 100%; }
+
+  #boton-hamburguesa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 48px;
+    height: 48px;
+    margin-right: 12px;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+
+  #dv-avatar {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    font-size: 1.2vw;
+  }
+  #dv-avatar img {
+    width: 2.5vw;
+    height: 2.5vw;
+    border-radius: 50%;
+    margin-left: 15px;
+    cursor: pointer;
+    object-fit: cover;
+  }
+
+  #menu-avatar {
+    position: absolute;
+    right: 2%;
+    top: 8vh;
+    background-color: #85C8FF;
+    color: #001391;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+    font-size: 1.1vw;
+    padding: 0;
+    display: none;
+    width: 18.7%;
+  }
+  #menu-avatar ul { list-style: none; padding: 0; margin: 0; }
+  #menu-avatar li { padding: 4% 0; cursor: pointer; }
+  #menu-avatar li.linea { border-bottom: 1px solid #FFFFFF; }
+
+  /* Sidebar desktop */
+  #side-bar {
+    width: 25%;
+    font-size: 0.95vw;
+    position: static;
+    left: 0;
+    transition: width .25s ease, padding .25s ease;
+    flex: 0 0 25%;
+  }
+  #side-bar a.menuop img {
+    width: 15% !important;
+    margin: 0 5px 0 0 !important;
+  }
+
+  #central {
+    width: 75%;
+    min-height: 82vh;
+    flex: 0 1 75%;
+    min-width: 0;
+  }
+
+  .menu-collapsed #side-bar {
+    width: 0 !important;
+    flex: 0 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+  }
+  .menu-collapsed #central {
+    width: 75% !important;
+    margin: 0 auto;
+  }
+}
+
+/* ============================================= */
+/* MÓVIL (<=767px) – TOP BAR y SIDEBAR OVERLAY  */
+/* ============================================= */
+@media only screen and (max-width: 767px){
+
+  /* --- TOP BAR móvil --- */
+  #top-bar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 9vh;
+    background-color: #001391;
+    color: #fff;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    column-gap: 8px;
+    padding: 0 4%;
+    box-sizing: border-box;
+    z-index: 1001;
+  }
+
+/* Botón hamburguesa */
+    #boton-hamburguesa {
+        grid-column: 1;
+        display: flex; /* Cambiado a flex para centrado vertical */
+        flex-direction: column; 
+        align-items: center;
+        justify-content: center;
+        gap: 0px;
+
+        /* 👉 MODIFICACIONES CLAVE PARA IGUALAR A ESCRITORIO */
+        width: 30px; /* Reducir al ancho de las líneas */
+        height: auto;
+        padding: 0; /* Asegurar que no hay relleno */
+        background: transparent !important; /* Asegurar que no hay fondo */
+        border: none !important; /* Eliminar borde del botón */
+        box-shadow: none !important; /* Eliminar cualquier sombra que cause el recuadro */
+        outline: none !important; /* Eliminar cualquier "focus" outline */
+        
+        cursor: pointer;
+    }
+
+  /* Logo centrado */
+  #logo_bar {
+    grid-column: 2;
+    text-align: center;
+    width: auto;
+  }
+  #logo_bar img {
+    height: 5vh;
+    width: auto;
+    max-width: 60%;
+  }
+
+  /* Avatar */
+  #dv-avatar {
+    grid-column: 3;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    font-family: 'BSBold', sans-serif;
+    font-size: 3vw;
+    color: #fff;
+  }
+  #dv-avatar span {
+    max-width: 70px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: none;
+  }
+  #dv-avatar img {
+    width: 5vh; height: 5vh;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  /* Menú avatar debajo de la barra */
+/* Menú avatar debajo de la barra (ESTILO ESCRITORIO EN MÓVIL) */
+ #menu-avatar {
+  position: absolute;
+  right: 4%; /* Ajuste para que se alinee mejor con el avatar en móvil */
+  top: 7.5vh; /* Ajuste para que el menú aparezca justo debajo de la barra */
+  width: 150px; /* Ancho fijo para evitar que se vea muy grande */
+  
+  background-color: #85C8FF;
+  color: #001391;
+  border-radius: 10px; /* Redondear las 4 esquinas */
+  text-align: center;
+  font-size: 14px; /* Tamaño de fuente fijo y legible */
+  padding: 0;
+  display: none;
+  z-index: 1002;
+ }
+ #menu-avatar ul { list-style: none; padding: 0; margin: 0; }
+ #menu-avatar li { 
+  padding: 10px 0; 
+  cursor: pointer; 
+  font-weight: bold; /* Hacer que el texto se vea como en escritorio */
+  border-radius: 10px; /* Aplicar el borde redondeado al ítem */
+ }
+ #menu-avatar li.linea { border-bottom: none; } /* Asegurar que no haya línea divisoria */
+  
+#central #box-slide {
+        margin-bottom: 60px !important; /* Usar !important para anular cualquier regla que pueda estarlo sobrescribiendo */
+        margin-top: 0 !important;       /* Asegurar que el margen superior no sea excesivo */
+    }
+ 
+    /* Sidebar overlay */
+  #side-bar {
+    position: absolute;
+    top: 9vh;
+    left: -100%;
+    transition: left 0.3s ease-in-out;
+    z-index: 999;
+    width: 100%;
+    background-color: #001391;
+    padding: 5vh 0;
+    color: #FFFFFF;
+    font-family: 'BSBold';
+    border-radius: 0 30px 30px 0;
+    box-sizing: border-box;
+    min-height: 82vh;
+    overflow-y: auto;
+  }
+  .menu-open #side-bar { left: 0; }
+  body.menu-open { overflow: hidden; }
+}
+
+/* ============================================= */
+/* ELEMENTOS GENERALES (footer, marquesina...)  */
+/* ============================================= */
+.marquesina{
+  background: #001391;
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin:20px 0;
+}
+.marquesina .letrablanca{ color:#fff; text-decoration: underline; }
+
+.footer{
+  background: #001391;
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin:20px 0;
+}
+
+.bannerGeneral {
+  width: 100%;
+  height: 350px;
+  display: block;
+  margin-bottom: 2%;
+  border-radius: 12px;
+}

@@ -1,0 +1,129 @@
+/* Piezas de Comunicación — estilos específicos */
+
+.page-header {
+  margin: 12px 0 16px;
+}
+.page-header h1 {
+  margin: 0 0 6px;
+  font-family: 'BSBold', system-ui, sans-serif;
+  color: #001391;
+}
+.lead {
+  margin: 0;
+  color: #334;
+}
+
+.selector {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+  padding: 14px 16px;
+  margin: 16px 0 8px;
+  max-width: 720px;
+}
+.lbl { font-weight: 600; color: #001391; }
+.select {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #cfd8ea;
+  font: inherit;
+}
+
+/* Grid de piezas */
+.catalog-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1%;
+  max-width: 90%;
+  margin: 0 auto 24px;
+  padding: 10px 0 20px;
+}
+
+/* Justificar a la izquierda cuando se indique desde JS */
+.catalog-wrapper.align-left {
+  justify-content: flex-start;
+}
+
+.catalog-item {
+  flex: 1 1 calc(30% - 10px);
+  max-width: calc(20% - 10px);
+  margin: 1%;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease, box-shadow .3s ease;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+.catalog-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.catalog-item:hover {
+  transform: scale(1.035);
+  z-index: 2;
+  filter: brightness(1.04);
+  box-shadow: 0 10px 28px rgba(0,0,0,.12);
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.catalog-item:hover .overlay { opacity: 1; }
+
+.page-footer {
+  margin: 12px 0 0;
+  padding: 12px 16px;
+  background: #001391;
+  color: #fff;
+  border-radius: 12px;
+}
+.page-footer a { color: #fff; text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .catalog-item {
+    flex: 1 1 calc(24% - 10px);
+    max-width: calc(24% - 10px);
+  }
+}
+@media (max-width: 768px) {
+  .selector {
+    grid-template-columns: 1fr;
+  }
+  .catalog-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    max-width: 94%;
+  }
+  .catalog-item {
+    flex: 1 1 90%;
+    max-width: 90%;
+    margin: 0;
+  }
+}
+@media (max-width: 480px) {
+  .catalog-wrapper { gap: 12px; }
+  .catalog-item {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

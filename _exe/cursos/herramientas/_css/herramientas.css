@@ -1,0 +1,129 @@
+/* ===== Contenedor principal para la imagen y las cards ===== */
+.course-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 10px 0 24px;
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+}
+
+/* ===== Estilos para la imagen y el contenido ===== */
+.course-image {
+    margin: 0;
+}
+.course-image img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px; /* Bordes redondeados para la imagen */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+}
+.course-content {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+    padding: 20px;
+    display: flex; /* Añadimos flexbox para controlar la disposición interna */
+    flex-direction: column;
+}
+
+/* ===== Card de introducción (título y texto) ===== */
+.intro-card {
+    margin-bottom: 20px;
+}
+.intro-card h1 {
+    margin: 0 0 8px;
+    font-family: 'BSBold', system-ui, sans-serif;
+    color: #001391;
+    font-size: 1.5rem;
+}
+.intro-card p {
+    margin: 0;
+}
+
+/* ===== Grid de temas (tarjetas) ===== */
+.grid-temas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en desktop para mejor distribución */
+    gap: 14px;
+}
+
+.t-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #f7f9ff;
+    border: 1px solid #e3e8ff;
+    border-radius: 14px;
+    min-height: 180px;
+    text-decoration: none;
+    color: #001391;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .06);
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+.t-card:hover {
+    transform: translateY(-2px);
+    background: #eef3ff;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, .08);
+}
+
+.t-body {
+    padding: 14px 14px 8px;
+}
+
+.t-body h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+}
+
+.t-body p {
+    margin: 0;
+    color: #334;
+}
+
+.t-tag {
+    align-self: flex-end;
+    margin: 0 12px 10px 0;
+    background: #2DCCCD;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: .85rem;
+}
+
+/* ===== Footer local ===== */
+.page-footer {
+    margin: 24px 0 0;
+    padding: 12px 16px;
+    background: #001391;
+    color: #fff;
+    border-radius: 12px;
+}
+
+.page-footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* --- */
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 1100px) {
+    .course-section {
+        grid-template-columns: 1fr; /* Una sola columna para la versión móvil */
+    }
+}
+
+@media (max-width: 900px) {
+    .grid-temas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .grid-temas {
+        grid-template-columns: 1fr; /* Una sola columna para pantallas muy pequeñas */
+    }
+}

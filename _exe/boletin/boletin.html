@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Boletín – aCERcándonos a la Red</title>
+
+  <link rel="icon" type="image/png" href="../../_img/favicon.png"/>
+  <link rel="stylesheet" href="../../_css/general.css"/>
+  <link rel="stylesheet" href="./_css/boletin.css"/>
+
+  <!-- jQuery + scripts comunes -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../../_src/general.js" type="module"></script>
+
+  <!-- Asegura layout 25%/75% como el resto del sitio -->
+  <style>
+    @media (min-width: 768px){
+      #container { display:flex; }
+      #side-bar { flex:0 0 25%; min-height:82vh; }
+      main      { flex:1 1 0;    min-height:82vh; padding:20px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <div id="side-bar"></div>
+
+    <main>
+      <!-- ===== CONTENIDO DE LA PÁGINA ===== -->
+
+      <img class="bannerGeneral"
+           src="https://www.acercandonos.com.mx/acercandonos/banner-boletin_2024.jpg"
+           alt="Boletín Somos CER">
+
+      <div class="marquesina">
+        <h3>
+          
+          <a class="letrablanca"
+              href="https://bbva-communications.appspot.com/site-comunicacioninternaglobal/category/estrategia/360/"
+              target="_blank" rel="noopener"></a>
+        </h3>
+      </div>
+
+      <section class="contenedorRevista">
+        <!-- Boletín actual (iframe) -->
+        <div class="revistaActual">
+          <!-- Nota: algunos iframes de Drive pueden bloquearse por CSP.
+               Si no carga, añade además un enlace "Abrir en pestaña nueva". -->
+          <iframe class="sizeRevista"
+                  src="https://drive.google.com/file/d/1EdZ3bG3Gdnu7IMdZIbffDHQYWncarMlW/preview"
+                  allowfullscreen></iframe>
+        </div>
+
+        <!-- Rejilla de boletines anteriores -->
+        <div class="panelRevista">
+
+          <!-- Cada tarjeta = una edición -->
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/somos_cer_dic24.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1KDjFY-snbWVeWMbKhALDtXGap_y0apcX/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/miniatura_boletin6.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1x-wEEugim4FpHo2oxlJaTjmCXZR7h1nf/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/miniatura_boletin5.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/19sEfdKP9Z14HtJDUEO6yvUJJn3Bd0bHl/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/miniatura_boletin4.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1Mm7GjXf0UGAzZiGzQj8TlPEE4F45T-hH/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/miniatura_boletin3.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1wbl2wmeUc0ONsB5WXG7D3PIIgdeL9h8y/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/somos_b4.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1T8s5vUimV8d8X76wTy47ZE5VtBPxaLA9/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/somos_b3.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1-bGuWIop-3QtP0U9BTw0lMefUNzRnu0Q/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/somos_b2.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/19D8rsM3Xy9IglHObmn5jiRFiXkC322bC/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-container">
+            <div class="flipper">
+              <div class="frontcad"
+                   style="background-image:url('https://www.acercandonos.com.mx/acercandonos/boletin1.jpg');">
+              </div>
+              <div class="backcad">
+                <a href="https://drive.google.com/file/d/1XTHfK8H8RduK192zN71SwGcBRPSWDMay/preview"
+                   target="_blank" rel="noopener">Ver Boletín</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="footer">
+        <br>Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada de la información contenida en este sitio.
+        Al entrar a este sitio aceptas las <a class="letrablanca subrayado" href="legal.html">condiciones de uso</a> del mismo. <br><br>
+      </div>
+
+      <!-- ===== FIN CONTENIDO ===== -->
+    </main>
+  </div>
+
+  <script>
+    $(function(){
+      $("#top-bar").load("../../_components/topbar.html");
+      $("#side-bar").load("../../_components/sidebar.html");
+    });
+  </script>
+</body>
+</html>

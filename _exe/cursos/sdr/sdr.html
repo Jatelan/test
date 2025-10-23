@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>SDR – Sistema de Recomendación | aCERcándonos</title>
+
+    <link rel="icon" type="image/png" href="/_img/favicon.png"/>
+    <link rel="stylesheet" href="/_css/general.css"/>
+    <link rel="stylesheet" href="./_css/sdr.css"/>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script type="module" src="/_src/general.js"></script>
+</head>
+<body>
+    <div id="top-bar"></div>
+
+    <div id="container">
+        <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+        <main>
+            <img class="bannerGeneral"
+                 src="https://www.acercandonos.com.mx/acercandonos/banner-sdr.png"
+                 alt="Sistema de Recomendación">
+
+            <section class="intro-tiles">
+                <article class="tile">
+                    <h3>Inicia tu aprendizaje</h3>
+                    <p>Fundamentos de la Recomendación.</p>
+                    <p class="actions">
+                        <a class="btn primary" target="_blank" rel="noopener"
+                           href="https://drive.google.com/file/d/1hyV92rgfbNWWcHdn2o23i0uy8aiI31ol/view">Ver</a>
+                    </p>
+                </article>
+
+                <article class="tile">
+                    <h3>Podcast SDR</h3>
+                    <p>Escucha los podcast que tenemos para ti.</p>
+                    <p class="actions">
+                        <a class="btn" href="./sdr-podcast.html" target="_blank" rel="noopener">Escuchar</a>
+                    </p>
+                </article>
+            </section>
+
+            <section class="course-section">
+                <figure class="course-image">
+                    <img src="https://www.acercandonos.com.mx/acercandonos/sdr.png" alt="SDR">
+                </figure>
+                <div class="course-content">
+                    <div class="intro-card">
+                        <h2>Sistema de Recomendación</h2>
+                        <p>
+                            Conoce los 9 Principios que integran el Sistema de Recomendación y avancemos a la mejora
+                            de la relación con nuestros Clientes.
+                        </p>
+                    </div>
+
+                    <div class="pill-row">
+                        <a class="pill" target="_blank" rel="noopener"
+                           href="https://drive.google.com/file/d/1sZJHy0nNulTmQaRVPj6q_h_V_3bIgPPg/view">Módulo 1 – Recopilación</a>
+                        <a class="pill" target="_blank" rel="noopener"
+                           href="https://drive.google.com/file/d/1HeMZ2oCaqVYwE6imiI-yTY112mFPvS_g/view">Módulo 2 – Recopilación</a>
+                        <a class="pill" target="_blank" rel="noopener"
+                           href="https://drive.google.com/file/d/1GpH85_u-tQ1foumDI2Nt2pwI9xw0gNC9/view">Módulo 3 – Recopilación</a>
+                    </div>
+
+                    <div class="grid-principios">
+                        <a class="p-card" href="./principio1.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP1.png" alt="">
+                            <span>Principio 1</span>
+                        </a>
+                        <a class="p-card" href="./principio2.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP2.png" alt="">
+                            <span>Principio 2</span>
+                        </a>
+                        <a class="p-card" href="./principio3.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP3.png" alt="">
+                            <span>Principio 3</span>
+                        </a>
+                        <a class="p-card" href="./principio4.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP4.png" alt="">
+                            <span>Principio 4</span>
+                        </a>
+                        <a class="p-card" href="./principio5.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/P5%20Informo.png" alt="">
+                            <span>Principio 5</span>
+                        </a>
+                        <a class="p-card" href="./principio6.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/P6%20Oriento.png" alt="">
+                            <span>Principio 6</span>
+                        </a>
+                        <a class="p-card" href="./principio7.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP7.png" alt="">
+                            <span>Principio 7</span>
+                        </a>
+                        <a class="p-card" href="./principio8.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/manita.png" alt="">
+                            <span>Principio 8</span>
+                        </a>
+                        <a class="p-card" href="./principio9.html">
+                            <img src="https://www.acercandonos.com.mx/acercandonos/iconP9.png" alt="">
+                            <span>Principio 9</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- <footer class="page-footer">
+                <p>
+                    Todos los derechos reservados. Prohibida la copia o reproducción total o parcial no autorizada.
+                    Al entrar aceptas las <a class="link" href="/_exe/legal.html">condiciones de uso</a>.
+                </p>
+            </footer> -->
+        </main>
+    </div>
+
+    <script>
+        // Inyección de topbar y sidebar (cache-busting)
+        $(function () {
+            $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+            $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+        });
+    </script>
+
+    <script src="./_js/sdr.js"></script>
+</body>
+</html>

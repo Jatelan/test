@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Soporte Documental — aCERcándonos</title>
+
+  <!-- Estilos base del sitio -->
+  <link rel="icon" type="image/png" sizes="16x16" href="/_img/favicon.png" />
+  <link rel="stylesheet" href="/_css/general.css" />
+  <!-- Estilos de esta página -->
+  <link rel="stylesheet" href="/_exe/soporte-documental/_css/soporte-documental.css" />
+
+  <!-- jQuery SIN type="module" para poder usar $.load -->
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <!-- JS global (inyecta topbar y sidebar; eventos comunes) -->
+  <script src="/_src/general.js" type="module"></script>
+
+  <!-- Asegura layout 25%/75% como el resto del sitio -->
+  <style>
+    @media (min-width: 768px){
+      #container { display:flex; }
+      #side-bar { flex:0 0 25%; min-height:82vh; }
+      main      { flex:1 1 0;    min-height:82vh; padding:20px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top bar unificada -->
+  <div id="top-bar"></div>
+
+  <div id="container">
+    <!-- Sidebar unificada -->
+    <aside id="side-bar" aria-label="Navegación lateral"></aside>
+
+    <!-- Contenido principal -->
+    <main id="main" tabindex="-1">
+      <!-- Banner hero (mismo tamaño global que Boletín) -->
+       <!-- <img
+        class="bannerGeneral"
+        src="https://www.acercandonos.com.mx/acercandonos/banner_site_sep25.jpg"
+        alt="Soporte Documental"
+      />  -->
+
+      <img class="bannerGeneral" src="https://www.acercandonos.com.mx/acercandonos/normativaBanner.jpg" alt="Procesos Hipotecarios">
+
+    <main class="container">
+        <section class="info-section">
+            <div class="content-box">
+                <img src="path/to/your/image.jpg" alt="Persona revisando documentos" class="image">
+                <div class="text-content">
+                    <h2>Soporte Documental</h2>
+                    <p>Es una herramienta diseñada para realizar las solicitudes de Soporte Documental de las Carteras de Hipotecario, Consumer Finance, TdC y Consumo.</p>
+                    <p>Por temas de Seguridad de la Información, solo las personas facultadas tendrán acceso a dicha herramienta, por medio de la cual podrán realizar la solicitud de manera amigable y sencilla, asegurando que sea recibida y atendida de acuerdo a nuestros Niveles de Servicio.</p>
+                    <p>En caso de alguna duda respecto al Sitio de Soporte Documental, favor de contactar a: <a href="mailto:lkd.particulares.mx@bbva.com">lkd.particulares.mx@bbva.com</a> con copia a <a href="mailto:roberto.astudillo@bbva.com">roberto.astudillo@bbva.com</a></p>
+                </div>
+            </div>
+            <a href="#" class="cta-button">Ingresar al Sitio Soporte Documental</a>
+        </section>
+    </main>
+    </main>
+  </div>
+
+  <!-- Inyección de componentes compartidos (con cache-busting) -->
+  <script>
+    $(function(){
+      $("#top-bar").load("/_components/topbar.html?ts=" + Date.now());
+      $("#side-bar").load("/_components/sidebar.html?ts=" + Date.now());
+    });
+  </script>
+</body>
+</html>
